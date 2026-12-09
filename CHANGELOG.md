@@ -2,6 +2,12 @@
 
 The changes in each release of the live edition. Written by `npm run release` from the commit messages, which follow [Conventional Commits](https://www.conventionalcommits.org).
 
+## [1.1.4](https://github.com/MIProSoft-Lab/MLProcessMap/compare/v1.1.3...v1.1.4) (2026-12-09)
+
+### Maintenance
+
+- Moved work prodcut attributes to a file to remove duplication of data ([314ee3a](https://github.com/MIProSoft-Lab/MLProcessMap/commit/314ee3a031e9e93a7719e63f5d7297b748a43a1c))
+
 ## [1.1.3](https://github.com/MIProSoft-Lab/MLProcessMap/compare/v1.1.2...v1.1.3) (2026-11-26)
 
 ### Features
