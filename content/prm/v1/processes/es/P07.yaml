@@ -16,23 +16,16 @@ outcomes:
   text: Las métricas y los benchmarks son trazables y comparables a lo largo del ciclo de vida.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: Los comportamientos y las restricciones del sistema definidos.
   serves:
   - a
   - b
 outputs:
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: >-
-    Las métricas de datos y de modelo, las líneas base y los benchmarks utilizados para la evaluación.
   serves:
   - a
   - b
   - c
 - workProduct: reporting-templates
-  name: Plantillas de informe
-  description: Formatos normalizados para informar de las métricas y hacer su seguimiento.
   serves:
   - c
 activities:

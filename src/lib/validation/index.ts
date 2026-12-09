@@ -14,7 +14,7 @@ import type { Rule } from './rule';
 import { citations } from './rules/citations';
 import { lifecycleDataflow, lifecycles } from './rules/lifecycles';
 import { outcomeEvidence, processIds, processOutcomes, processUniqueIds } from './rules/processes';
-import { processTranslations, uiTranslations } from './rules/translations';
+import { processTranslations, uiTranslations, workProductTranslations } from './rules/translations';
 import { versions } from './rules/versions';
 import { workProductDeadEnds, workProductFlow } from './rules/work-products';
 
@@ -29,6 +29,7 @@ export const rules: Rule[] = [
   citations,
   workProductFlow,
   processTranslations,
+  workProductTranslations,
   lifecycles,
   uiTranslations,
   outcomeEvidence,

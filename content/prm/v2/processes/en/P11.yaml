@@ -20,37 +20,23 @@ outcomes:
   text: Data quality issues that could not be resolved during cleaning are reported.
 inputs:
 - workProduct: raw-dataset
-  name: Raw Dataset
-  description: The data collected in the staging area.
   serves:
   - a
   - c
 - workProduct: exploratory-data-analysis-report
-  name: Exploratory Data Analysis Report
-  description: >-
-    A summary of statistical characteristics, visualizations, patterns, and trends in the data.
   serves:
   - a
   - b
 - workProduct: data-quality-report
-  name: Data Quality Report
-  description: >-
-    Documents defects, missing values, and outliers to take into account when planning the cleaning activities.
   serves:
   - a
   - b
   - d
 outputs:
 - workProduct: cleaned-dataset
-  name: Cleaned Dataset
-  description: The verified data with issues resolved.
   serves:
   - a
 - workProduct: data-cleaning-record
-  name: Data Cleaning Record
-  description: >-
-    A log of transformations applied, tools used, traceability links between raw and cleaned data, and
-    unresolved quality issues.
   serves:
   - b
   - c

@@ -19,21 +19,14 @@ outcomes:
     A Model Selection Record describing the choice, justification, and constraints is produced.
 inputs:
 - workProduct: technical-problem-statement
-  name: Technical Problem Statement
-  description: The problem and its measurable success criteria.
   serves:
   - a
   - b
 - workProduct: solution-class-selection-record
-  name: Solution Class Selection Record
-  description: The solution class selected and the rationale for it.
   serves:
   - a
 outputs:
 - workProduct: model-selection-record
-  name: Model Selection Record
-  description: >-
-    The candidate techniques, their comparison, the technique selected, and the rationale.
   serves:
   - a
   - b

@@ -25,8 +25,6 @@ outcomes:
   text: Se registran las no conformidades para su corrección.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: La aplicación completa con el modelo incorporado.
   serves:
   - a
   - b
@@ -34,18 +32,12 @@ inputs:
   - d
   - e
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: Los requisitos frente a los que se verifica el sistema.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: system-verification-report
-  name: Informe de verificación del sistema
-  description: >-
-    Los resultados de la verificación funcional, de rendimiento, de tolerancia a fallos y de la preparación
-    operativa, y las no conformidades encontradas.
   serves:
   - a
   - b

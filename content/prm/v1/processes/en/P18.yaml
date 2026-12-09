@@ -21,45 +21,29 @@ outcomes:
   text: Traceability between the model and system components is established.
 inputs:
 - workProduct: model-artifact
-  name: Model Artifact
-  description: The model approved for use.
   serves:
   - a
 - workProduct: system-codebase
-  name: System Codebase
-  description: The existing source code of the software system.
   serves:
   - a
   - b
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: >-
-    The structure of the system, including the arrangement for tolerating incorrect outputs.
   serves:
   - a
   - c
   - e
 - workProduct: design-baseline
-  name: Design Baseline
-  description: >-
-    The design of the components and interfaces through which the model is connected.
   serves:
   - a
   - b
   - e
 outputs:
 - workProduct: integrated-system
-  name: Integrated System
-  description: >-
-    The software with the model embedded, including adapted interfaces and safeguards.
   serves:
   - a
   - b
   - c
 - workProduct: integration-record
-  name: Integration Record
-  description: >-
-    The code changes, interfaces, safeguards, and traceability links between the model and system components.
   serves:
   - d
   - e

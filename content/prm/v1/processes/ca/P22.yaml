@@ -25,8 +25,6 @@ outcomes:
     de resposta.
 inputs:
 - workProduct: live-model-outputs
-  name: Sortides del model en producció
-  description: Les prediccions amb dades reals, registrades juntament amb les seves entrades.
   serves:
   - a
   - b
@@ -34,8 +32,6 @@ inputs:
   - d
 outputs:
 - workProduct: monitoring-record
-  name: Registre de monitoratge
-  description: Els indicadors seguits, les observacions, les incidències i les responsabilitats.
   serves:
   - a
   - b
@@ -43,8 +39,6 @@ outputs:
   - d
   - f
 - workProduct: alerting-configuration
-  name: Configuració d'alertes
-  description: Els llindars, les regles i les respostes de cada alerta.
   serves:
   - e
 activities:

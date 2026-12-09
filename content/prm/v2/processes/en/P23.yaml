@@ -29,75 +29,49 @@ outcomes:
     Operation records are produced and traced to requirements and architectural decisions.
 inputs:
 - workProduct: deployment-artifacts
-  name: Deployment Artifacts
-  description: The packaged model and live instance to operate.
   serves:
   - a
   - b
 - workProduct: integrated-system
-  name: Integrated System
-  description: The software system the model is embedded in.
   serves:
   - b
   - e
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: Serving mode and fallback strategy.
   serves:
   - a
   - b
   - e
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - a
   - c
   - g
 - workProduct: disaster-recovery-plan
-  name: Disaster Recovery Plan
-  description: >-
-    The backup strategies, recovery objectives, and recovery procedures for the critical components of
-    the system.
   serves:
   - e
 - workProduct: monitoring-record
-  name: Monitoring Record
-  description: Drift, performance, and incident information.
   serves:
   - c
   - f
 - workProduct: alerting-configuration
-  name: Alerting Configuration
-  description: The rules and thresholds operators respond to.
   serves:
   - e
   - f
 outputs:
 - workProduct: live-model-outputs
-  name: Live Model Outputs
-  description: Predictions served on production data.
   serves:
   - b
   - d
 - workProduct: operational-procedures
-  name: Operational Procedures
-  description: Runbooks, contingency procedures, and user documentation.
   serves:
   - a
   - e
 - workProduct: operation-records
-  name: Operation Records
-  description: Service performance, resource use, incidents, and requests.
   serves:
   - c
   - f
   - g
 - workProduct: maintenance-requests
-  name: Maintenance Requests
-  description: Issues that operating procedures cannot resolve.
   serves:
   - f
 activities:

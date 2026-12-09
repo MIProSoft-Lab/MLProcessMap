@@ -34,8 +34,6 @@ outcomes:
     Non-conformances are recorded for corrective action and traced to the requirements.
 inputs:
 - workProduct: integrated-system
-  name: Integrated System
-  description: The complete application with the model embedded.
   serves:
   - b
   - c
@@ -44,9 +42,6 @@ inputs:
   - f
   - g
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: >-
-    The functional, performance, and quality requirements of the system and its technical cost baseline.
   serves:
   - a
   - b
@@ -54,56 +49,32 @@ inputs:
   - e
   - i
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - a
   - b
   - c
 - workProduct: design-baseline
-  name: Design Baseline
-  description: >-
-    The agreed design of components, interfaces, and data and model management structures.
   serves:
   - a
   - b
   - i
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: >-
-    The architecture description, with data and model flow diagrams, decision logs, dependency management,
-    and expected infrastructure costs.
   serves:
   - d
   - f
   - g
 - workProduct: disaster-recovery-plan
-  name: Disaster Recovery Plan
-  description: >-
-    The backup strategies, recovery objectives, and recovery procedures for the critical components of
-    the system.
   serves:
   - d
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: >-
-    The data-level, model-level, training, and cost metrics, baselines, and benchmarks used for assessment.
   serves:
   - a
   - c
 - workProduct: reporting-templates
-  name: Reporting Templates
-  description: The standardized formats for reporting metrics.
   serves:
   - h
 outputs:
 - workProduct: system-verification-report
-  name: System Verification Report
-  description: >-
-    The verification strategy, the results of functional, performance, fault tolerance, environment, and
-    operational readiness verification, and the non-conformances found.
   serves:
   - a
   - b

@@ -34,8 +34,6 @@ outcomes:
     Les no conformitats es registren per a l'acció correctiva i es tracen fins als requisits.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrat
-  description: L'aplicació completa amb el model incorporat.
   serves:
   - b
   - c
@@ -44,9 +42,6 @@ inputs:
   - f
   - g
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: >-
-    Els requisits funcionals, de rendiment i de qualitat del sistema i la seva línia de base de cost tècnic.
   serves:
   - a
   - b
@@ -54,57 +49,32 @@ inputs:
   - e
   - i
 - workProduct: architecture-requirements-specification
-  name: Especificació de requisits d'arquitectura
-  description: >-
-    Els requisits d'interfície i els indicadors i objectius de nivell de servei que l'arquitectura ha de
-    suportar.
   serves:
   - a
   - b
   - c
 - workProduct: design-baseline
-  name: Línia de base del disseny
-  description: >-
-    El disseny acordat dels components, les interfícies i les estructures de gestió de dades i de models.
   serves:
   - a
   - b
   - i
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: >-
-    La descripció de l'arquitectura, amb els diagrames de flux de dades i de models, els registres de decisions,
-    la gestió de dependències i els costs d'infraestructura previstos.
   serves:
   - d
   - f
   - g
 - workProduct: disaster-recovery-plan
-  name: Pla de recuperació davant desastres
-  description: >-
-    Les estratègies de còpia de seguretat, els objectius de recuperació i els procediments de recuperació dels
-    components crítics del sistema.
   serves:
   - d
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades, de model, d'entrenament i de cost, les línies de base i els bancs de proves que
-    s'empren per a l'avaluació.
   serves:
   - a
   - c
 - workProduct: reporting-templates
-  name: Plantilles d'informe
-  description: Els formats normalitzats per informar de les mètriques.
   serves:
   - h
 outputs:
 - workProduct: system-verification-report
-  name: Informe de verificació del sistema
-  description: >-
-    L'estratègia de verificació, els resultats de la verificació funcional, de rendiment, de tolerància a
-    fallades, de l'entorn i de la preparació operacional, i les no conformitats trobades.
   serves:
   - a
   - b

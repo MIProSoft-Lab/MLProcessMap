@@ -24,40 +24,28 @@ outcomes:
   text: S'emmagatzemen els models entrenats i les metadades per a l'avaluació.
 inputs:
 - workProduct: model-selection-record
-  name: Registre de selecció del model
-  description: Les tècniques seleccionades per a l'entrenament.
   serves:
   - b
 - workProduct: labeled-dataset
-  name: Conjunt de dades etiquetat
-  description: El conjunt de dades etiquetat i processat.
   serves:
   - a
   - b
 - workProduct: optimized-model-configuration
-  name: Configuració optimitzada del model
-  description: La configuració per a una nova versió del model.
   serves:
   - b
   - c
   optional: true
 outputs:
 - workProduct: model-artifact
-  name: Artefacte del model
-  description: El model ajustat, amb les seves mesures de transparència.
   serves:
   - b
   - d
   - f
 - workProduct: dataset-partitions
-  name: Particions del conjunt de dades
-  description: Els conjunts d'entrenament, de validació i de prova.
   serves:
   - a
   - f
 - workProduct: model-training-record
-  name: Registre d'entrenament del model
-  description: Les configuracions, les llavors aleatòries, els procediments i els resultats de l'entrenament.
   serves:
   - c
   - d

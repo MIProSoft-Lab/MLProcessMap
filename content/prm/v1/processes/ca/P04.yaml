@@ -19,25 +19,17 @@ outcomes:
   text: Es defineixen els mecanismes de reentrenament i de monitoratge.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: Els requisits funcionals, de rendiment, de qualitat i d'interfície del sistema.
   serves:
   - a
   - c
   - d
   - e
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: Els requisits sobre les dades que necessita el sistema.
   serves:
   - b
   - c
 outputs:
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: >-
-    La descripció de l'arquitectura, amb els diagrames de flux de dades i de models i els registres de
-    decisions.
   serves:
   - a
   - b

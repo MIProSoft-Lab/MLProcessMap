@@ -18,25 +18,17 @@ outcomes:
     S'estableix la traçabilitat entre els elements de disseny, els requisits i la verificació.
 inputs:
 - workProduct: system-analysis-report
-  name: Informe d'anàlisi del sistema
-  description: Els resultats de les anàlisis i els compromisos que fonamenten les decisions de disseny.
   serves:
   - a
   - b
   - c
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: Els requisits funcionals, de rendiment, de qualitat i d'interfície del sistema.
   serves:
   - a
   - c
   - d
 outputs:
 - workProduct: design-baseline
-  name: Línia de base del disseny
-  description: >-
-    El disseny acordat dels components, les interfícies i les estructures de gestió de dades i de models, amb la
-    seva justificació i traçabilitat.
   serves:
   - a
   - b

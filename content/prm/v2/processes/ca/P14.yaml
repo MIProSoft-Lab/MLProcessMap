@@ -19,48 +19,29 @@ outcomes:
     Es produeix un Registre de selecció del model que descriu l'elecció, la justificació i les restriccions.
 inputs:
 - workProduct: technical-problem-statement
-  name: Enunciat tècnic del problema
-  description: El problema i els seus criteris d'èxit mesurables.
   serves:
   - a
   - b
 - workProduct: solution-class-selection-record
-  name: Registre de selecció de la classe de solució
-  description: La classe de solució escollida i la seva justificació.
   serves:
   - a
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades, de model, d'entrenament i de cost, les línies de base i els bancs de proves que
-    s'empren per a l'avaluació.
   serves:
   - a
   - b
 - workProduct: labeled-dataset
-  name: Conjunt de dades etiquetat
-  description: El conjunt de dades amb valors objectiu o categories assignats a cada mostra.
   serves:
   - b
   - c
 - workProduct: exploratory-data-analysis-report
-  name: Informe d'anàlisi exploratòria de dades
-  description: Les característiques, els patrons i els senyals febles trobats a les dades.
   serves:
   - a
   - b
 - workProduct: cost-and-resource-constraint-record
-  name: Registre de restriccions de cost i recursos
-  description: >-
-    Els requisits computacionals estimats, els costs d'entrenament i els límits de recursos d'inferència de la
-    classe de solució escollida.
   serves:
   - a
 outputs:
 - workProduct: model-selection-record
-  name: Registre de selecció del model
-  description: >-
-    Les tècniques candidates, la seva comparació, la tècnica escollida i la justificació.
   serves:
   - a
   - b

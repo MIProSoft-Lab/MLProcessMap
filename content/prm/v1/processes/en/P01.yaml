@@ -18,29 +18,20 @@ outcomes:
     Traceability between the problem, KPIs, and the solution rationale is established.
 inputs:
 - workProduct: business-goals-and-constraints
-  name: Business Goals and Constraints
-  description: The organizational objectives and the limits within which they have to be met.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: technical-problem-statement
-  name: Technical Problem Statement
-  description: >-
-    The problem expressed in data terms, with its success criteria, early risks, and operational concept.
   serves:
   - a
   - c
 - workProduct: solution-class-selection-record
-  name: Solution Class Selection Record
-  description: The solution classes compared, the one selected, and the rationale.
   serves:
   - b
   - c
 - workProduct: data-landscape-assessment
-  name: Data Landscape Assessment
-  description: The viability of a data-driven solution given the available data and resources.
   serves:
   - a
   - b

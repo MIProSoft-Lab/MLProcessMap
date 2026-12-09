@@ -24,30 +24,20 @@ outcomes:
     desplegament.
 inputs:
 - workProduct: model-artifact
-  name: Artefacte del model
-  description: El model validat i provat que s'ha de desplegar.
   serves:
   - a
   - b
   - c
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: L'estratègia de desplegament i l'entorn de destinació.
   serves:
   - a
   - e
 - workProduct: disaster-recovery-plan
-  name: Pla de recuperació davant desastres
-  description: >-
-    Les estratègies de còpia de seguretat, els objectius de recuperació i els procediments de recuperació dels
-    components crítics del sistema.
   serves:
   - a
   - e
 outputs:
 - workProduct: deployment-artifacts
-  name: Artefactes de desplegament
-  description: El model empaquetat, l'entrada al registre i la instància en funcionament.
   serves:
   - a
   - b
@@ -55,8 +45,6 @@ outputs:
   - d
   - e
 - workProduct: deployment-record
-  name: Registre de desplegament
-  description: Les configuracions, les versions i les divergències respecte del pla.
   serves:
   - e
   - f

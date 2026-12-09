@@ -32,49 +32,32 @@ outcomes:
     y con el linaje del modelo.
 inputs:
 - workProduct: maintenance-requests
-  name: Solicitudes de mantenimiento
-  description: Los problemas escalados desde la operación que necesitan un cambio.
   serves:
   - b
   - c
 - workProduct: monitoring-record
-  name: Registro de monitorización
-  description: Las evidencias de deriva y de rendimiento.
   serves:
   - b
   - g
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: El sistema cuya capacidad se sostiene.
   serves:
   - c
   - d
   - e
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: >-
-    Los desencadenantes de reentrenamiento, los puntos de control de validación y los mecanismos de reversión.
   serves:
   - a
   - d
 - workProduct: disaster-recovery-plan
-  name: Plan de recuperación ante desastres
-  description: >-
-    Las estrategias de copia de seguridad, los objetivos de recuperación y los procedimientos de recuperación
-    de los componentes críticos del sistema.
   serves:
   - a
   - d
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: Los criterios para volver a evaluar un modelo revisado.
   serves:
   - f
   - g
 outputs:
 - workProduct: maintenance-records
-  name: Registros de mantenimiento
-  description: Las acciones, los resultados, las tendencias y el linaje del modelo.
   serves:
   - a
   - b

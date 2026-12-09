@@ -40,6 +40,50 @@ export const processTranslations: Rule = {
   },
 };
 
+export const workProductTranslations: Rule = {
+  id: 'work-product-translations',
+  description:
+    'A translated work product list has the same work products, in the same order and with the same type and scope, as the English one.',
+  severity: 'error',
+  check({ content, report }) {
+    for (const version of content.versions) {
+      const english = content.workProductsFile(version.id, defaultLocale) ?? [];
+      const englishFile = display(paths.workProducts(version.id, defaultLocale));
+      const englishById = new Map(english.map((entry) => [entry.id, entry]));
+
+      for (const locale of locales) {
+        if (locale === defaultLocale) continue;
+        const translated = content.workProductsFile(version.id, locale);
+        if (!translated) continue;
+        const file = paths.workProducts(version.id, locale);
+
+        const here = translated.map((entry) => entry.id).join(', ') || 'none';
+        const inEnglish = english.map((entry) => entry.id).join(', ') || 'none';
+        if (here !== inEnglish) {
+          report(
+            file,
+            `The work products differ from the English file (here: ${here}; in English: ${inEnglish}).`,
+            `A translation only changes the name and description: keep the IDs and order of ${englishFile}.`,
+          );
+        }
+
+        for (const entry of translated) {
+          const inEnglishEntry = englishById.get(entry.id);
+          if (!inEnglishEntry) continue;
+          for (const field of ['type', 'external'] as const) {
+            if (entry[field] === inEnglishEntry[field]) continue;
+            report(
+              file,
+              `"${entry.id}" has ${field} ${entry[field]} here, but ${inEnglishEntry[field]} in English.`,
+              `The ${field} is not translated: use the value of ${englishFile}, which the site uses.`,
+            );
+          }
+        }
+      }
+    }
+  },
+};
+
 /** `placeholdersOf('{n} of {total} processes')` is `"n, total"`. */
 const placeholdersOf = (text: string) =>
   [...text.matchAll(/\{(\w+)\}/g)]

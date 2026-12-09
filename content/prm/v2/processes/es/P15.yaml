@@ -24,42 +24,28 @@ outcomes:
   text: Se almacenan los modelos entrenados y sus metadatos para su evaluación.
 inputs:
 - workProduct: model-selection-record
-  name: Registro de selección del modelo
-  description: Las técnicas seleccionadas para el entrenamiento.
   serves:
   - b
 - workProduct: labeled-dataset
-  name: Conjunto de datos etiquetado
-  description: El conjunto de datos etiquetado y procesado.
   serves:
   - a
   - b
 - workProduct: optimized-model-configuration
-  name: Configuración optimizada del modelo
-  description: La configuración de una nueva versión del modelo.
   serves:
   - b
   - c
   optional: true
 outputs:
 - workProduct: model-artifact
-  name: Artefacto del modelo
-  description: El modelo ajustado, con sus medidas de transparencia.
   serves:
   - b
   - d
   - f
 - workProduct: dataset-partitions
-  name: Particiones del conjunto de datos
-  description: Los conjuntos de entrenamiento, validación y prueba.
   serves:
   - a
   - f
 - workProduct: model-training-record
-  name: Registro de entrenamiento del modelo
-  description: >-
-    Las configuraciones, las semillas aleatorias, los procedimientos y los resultados del entrenamiento,
-    incluida la justificación de los experimentos descartados.
   serves:
   - c
   - d

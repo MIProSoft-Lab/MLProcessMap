@@ -17,23 +17,16 @@ outcomes:
   text: Metrics and benchmarks are traceable and comparable across the lifecycle.
 inputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: The defined system behaviors and constraints.
   serves:
   - a
   - b
 outputs:
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: >-
-    The data-level and model-level metrics, baselines, and benchmarks used for assessment.
   serves:
   - a
   - b
   - c
 - workProduct: reporting-templates
-  name: Reporting Templates
-  description: Standardized formats for reporting and tracking metrics.
   serves:
   - c
 activities:

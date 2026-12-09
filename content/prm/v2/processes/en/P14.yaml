@@ -19,47 +19,29 @@ outcomes:
     A Model Selection Record describing the choice, justification, and constraints is produced.
 inputs:
 - workProduct: technical-problem-statement
-  name: Technical Problem Statement
-  description: The problem and its measurable success criteria.
   serves:
   - a
   - b
 - workProduct: solution-class-selection-record
-  name: Solution Class Selection Record
-  description: The solution class selected and the rationale for it.
   serves:
   - a
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: >-
-    The data-level, model-level, training, and cost metrics, baselines, and benchmarks used for assessment.
   serves:
   - a
   - b
 - workProduct: labeled-dataset
-  name: Labeled Dataset
-  description: The dataset with target values or categories assigned to each sample.
   serves:
   - b
   - c
 - workProduct: exploratory-data-analysis-report
-  name: Exploratory Data Analysis Report
-  description: The characteristics, patterns, and weak signals found in the data.
   serves:
   - a
   - b
 - workProduct: cost-and-resource-constraint-record
-  name: Cost and Resource Constraint Record
-  description: >-
-    The estimated computational requirements, training costs, and inference resource limits of the selected
-    solution class.
   serves:
   - a
 outputs:
 - workProduct: model-selection-record
-  name: Model Selection Record
-  description: >-
-    The candidate techniques, their comparison, the technique selected, and the rationale.
   serves:
   - a
   - b

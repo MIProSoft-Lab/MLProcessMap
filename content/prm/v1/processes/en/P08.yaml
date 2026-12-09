@@ -21,24 +21,16 @@ outcomes:
   text: Relationships between data requirements and sources are established.
 inputs:
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: The data needs derived from the system requirements.
   serves:
   - a
   - d
   - e
 - workProduct: data-landscape-assessment
-  name: Data Landscape Assessment
-  description: The preliminary evaluation of the data available to the project.
   serves:
   - b
   - d
 outputs:
 - workProduct: data-catalog
-  name: Data Catalog
-  description: >-
-    The inventory of internal and external sources, with their quality assessments and legal and ethical
-    reviews.
   serves:
   - a
   - b

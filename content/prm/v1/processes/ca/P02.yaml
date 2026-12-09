@@ -28,24 +28,16 @@ outcomes:
     del sistema.
 inputs:
 - workProduct: technical-problem-statement
-  name: Enunciat tècnic del problema
-  description: El problema, els criteris d'èxit i el concepte operacional.
   serves:
   - b
   - c
   - d
 - workProduct: stakeholder-list
-  name: Llista de parts interessades
-  description: Una llista inicial de les parts que tenen interès en el sistema.
   serves:
   - a
   - h
 outputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificació de requisits de les parts interessades
-  description: >-
-    Els requisits de les parts interessades acordats i prioritzats, amb el seu context d'ús i la seva
-    traçabilitat.
   serves:
   - a
   - b

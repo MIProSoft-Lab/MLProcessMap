@@ -21,24 +21,18 @@ outcomes:
     Es produeix un Registre d'optimització del model que documenta les estratègies de cerca i les decisions.
 inputs:
 - workProduct: model-artifact
-  name: Artefacte del model
-  description: El model entrenat que s'ha de millorar.
   serves:
   - a
   - c
   - d
 outputs:
 - workProduct: optimized-model-configuration
-  name: Configuració optimitzada del model
-  description: Els hiperparàmetres i la configuració seleccionats per a la versió següent del model.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: model-optimization-record
-  name: Registre d'optimització del model
-  description: L'estratègia de cerca, les configuracions provades, els resultats de validació i les decisions.
   serves:
   - b
   - e

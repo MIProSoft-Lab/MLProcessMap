@@ -23,42 +23,28 @@ outcomes:
   text: Trained models and metadata are stored for evaluation.
 inputs:
 - workProduct: model-selection-record
-  name: Model Selection Record
-  description: The techniques selected for training.
   serves:
   - b
 - workProduct: labeled-dataset
-  name: Labeled Dataset
-  description: The labeled and processed dataset.
   serves:
   - a
   - b
 - workProduct: optimized-model-configuration
-  name: Optimized Model Configuration
-  description: The configuration for a new version of the model.
   serves:
   - b
   - c
   optional: true
 outputs:
 - workProduct: model-artifact
-  name: Model Artifact
-  description: The fitted model, with its transparency measures.
   serves:
   - b
   - d
   - f
 - workProduct: dataset-partitions
-  name: Dataset Partitions
-  description: The training, validation, and test sets.
   serves:
   - a
   - f
 - workProduct: model-training-record
-  name: Model Training Record
-  description: >-
-    The configurations, random seeds, procedures, and results of training, including the rationale for
-    discarded experiments.
   serves:
   - c
   - d

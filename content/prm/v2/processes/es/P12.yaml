@@ -23,27 +23,17 @@ outcomes:
     resultante.
 inputs:
 - workProduct: cleaned-dataset
-  name: Conjunto de datos limpio
-  description: Los datos verificados con sus problemas de calidad resueltos.
   serves:
   - a
 - workProduct: exploratory-data-analysis-report
-  name: Informe de análisis exploratorio de datos
-  description: Las características, patrones y señales débiles encontrados en los datos.
   serves:
   - a
   - d
 outputs:
 - workProduct: enriched-dataset
-  name: Conjunto de datos enriquecido
-  description: El conjunto de datos con fuentes integradas, características derivadas y muestras aumentadas.
   serves:
   - a
 - workProduct: data-enrichment-record
-  name: Registro de enriquecimiento de datos
-  description: >-
-    La estrategia de enriquecimiento, las operaciones aplicadas, los conflictos resueltos y la procedencia de
-    cada característica.
   serves:
   - b
   - c

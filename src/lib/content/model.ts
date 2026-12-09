@@ -13,10 +13,12 @@ import {
   uiSchema,
   versionsSchema,
   workProductsSchema,
+  type IO,
   type Lifecycle,
   type Process,
+  type ProcessFile,
   type Version,
-  type WorkProductMeta,
+  type WorkProductEntry,
 } from './schemas';
 import { deriveWorkProducts, type WorkProduct } from './work-products';
 import type { z } from 'astro/zod';
@@ -62,9 +64,25 @@ export function createContent(files: ContentFiles) {
     return idsIn(files, paths.processDir(version, defaultLocale));
   }
 
+  const resolved = new Map<string, Localized<Process>>();
+
+  /** A process, with the name and description of each input and output from the work products of its language. */
   function getProcess(version: string, id: string, locale: Locale): Localized<Process> {
-    const p = localized((l) => paths.process(version, l, id), locale, processSchema);
-    if (!p) throw new Error(`Unknown process ${version}/${id}`);
+    const key = `${version}/${locale}/${id}`;
+    let p = resolved.get(key);
+    if (!p) {
+      const file = localized((l) => paths.process(version, l, id), locale, processSchema);
+      if (!file) throw new Error(`Unknown process ${version}/${id}`);
+      // A process shown in English keeps the English names.
+      const entries = workProductsById(version, file.translated ? locale : defaultLocale);
+      const resolve = (io: ProcessFile['inputs'][number]): IO => {
+        const entry = entries.get(io.workProduct);
+        return { ...io, name: entry?.name ?? io.workProduct, description: entry?.description ?? '' };
+      };
+      const data = file.data;
+      p = { data: { ...data, inputs: data.inputs.map(resolve), outputs: data.outputs.map(resolve) }, translated: file.translated };
+      resolved.set(key, p);
+    }
     return p;
   }
 
@@ -83,15 +101,34 @@ export function createContent(files: ContentFiles) {
     return l;
   }
 
-  /** The type and scope of the work products of a version, from work-products.yaml. */
-  function workProductMeta(version: string): WorkProductMeta[] {
-    const path = paths.workProducts(version);
-    return files[path] !== undefined ? load(path, workProductsSchema).workProducts : [];
+  /**
+   * The work products of a version as listed in work-products/<lang>.yaml.
+   * The type and scope always come from the English file; a work product a
+   * language does not list keeps its English name and description.
+   */
+  function workProductEntries(version: string, locale: Locale = defaultLocale): WorkProductEntry[] {
+    const english = workProductsFile(version, defaultLocale) ?? [];
+    if (locale === defaultLocale) return english;
+    const translated = new Map((workProductsFile(version, locale) ?? []).map((w) => [w.id, w]));
+    return english.map((w) => {
+      const t = translated.get(w.id);
+      return t ? { ...w, name: t.name, description: t.description || w.description } : w;
+    });
+  }
+
+  /** The work products of one language's file as written, or undefined when the language has none. */
+  function workProductsFile(version: string, locale: string): WorkProductEntry[] | undefined {
+    const path = paths.workProducts(version, locale);
+    return files[path] !== undefined ? load(path, workProductsSchema).workProducts : undefined;
+  }
+
+  function workProductsById(version: string, locale: Locale) {
+    return new Map(workProductEntries(version, locale).map((w) => [w.id, w]));
   }
 
   /** Work products of a version, with the processes that produce and use them. */
   function getWorkProducts(version: string, locale: Locale): WorkProduct[] {
-    return deriveWorkProducts(getProcesses(version, locale).map((p) => p.data), workProductMeta(version), locale);
+    return deriveWorkProducts(getProcesses(version, locale).map((p) => p.data), workProductEntries(version, locale), locale);
   }
 
   /** The interface strings of a language as "section.key" → text, or undefined when it has no file. */
@@ -118,7 +155,8 @@ export function createContent(files: ContentFiles) {
     getProcesses,
     lifecycleIds,
     getLifecycle,
-    workProductMeta,
+    workProductEntries,
+    workProductsFile,
     getWorkProducts,
     uiStrings,
   };

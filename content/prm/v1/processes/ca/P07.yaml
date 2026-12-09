@@ -17,23 +17,16 @@ outcomes:
   text: Les mètriques i els bancs de proves són traçables i comparables al llarg del cicle de vida.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: Els comportaments i les restriccions del sistema definits.
   serves:
   - a
   - b
 outputs:
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades i de model, les línies de base i els bancs de proves que s'empren per a l'avaluació.
   serves:
   - a
   - b
   - c
 - workProduct: reporting-templates
-  name: Plantilles d'informe
-  description: Formats normalitzats per informar de les mètriques i fer-ne el seguiment.
   serves:
   - c
 activities:

@@ -1,0 +1,251 @@
+workProducts:
+  - id: alerting-configuration
+    type: information-item
+    external: false
+    name: Configuración de alertas
+    description: Los umbrales, las reglas y las respuestas de cada alerta.
+  - id: archived-assets
+    type: artifact
+    external: false
+    name: Activos archivados
+    description: Los datos, los artefactos del modelo, el linaje y los registros que se conservan como referencia
+      o para auditoría.
+  - id: business-goals-and-constraints
+    type: information-item
+    external: true
+    name: Objetivos y restricciones del negocio
+    description: Los objetivos de la organización y los límites dentro de los cuales deben alcanzarse.
+  - id: cleaned-dataset
+    type: artifact
+    external: false
+    name: Conjunto de datos limpio
+    description: Los datos verificados con los problemas resueltos.
+  - id: data-catalog
+    type: information-item
+    external: false
+    name: Catálogo de datos
+    description: El inventario de fuentes internas y externas, con sus evaluaciones de calidad y las revisiones
+      legales y éticas.
+  - id: data-cleaning-record
+    type: record
+    external: false
+    name: Registro de limpieza de datos
+    description: Un registro de las transformaciones aplicadas, las herramientas usadas, los vínculos de
+      trazabilidad entre los datos en bruto y los limpios y los problemas de calidad no resueltos.
+  - id: data-collection-record
+    type: record
+    external: false
+    name: Registro de recopilación de datos
+    description: La correspondencia de datos, los metadatos, los registros de extracción y la información de
+      monitorización, con las decisiones y los parámetros de la recopilación.
+  - id: data-enrichment-record
+    type: record
+    external: false
+    name: Registro de enriquecimiento de datos
+    description: La estrategia de enriquecimiento, las operaciones aplicadas, los conflictos resueltos y la
+      procedencia de cada característica.
+  - id: data-labeling-record
+    type: record
+    external: false
+    name: Registro de etiquetado de datos
+    description: Las pautas de etiquetado, los metadatos de los anotadores, los resultados del control de calidad
+      y la configuración del proceso.
+  - id: data-landscape-assessment
+    type: information-item
+    external: false
+    name: Evaluación del panorama de datos
+    description: La viabilidad de una solución basada en datos según los datos y los recursos disponibles.
+  - id: data-quality-report
+    type: information-item
+    external: false
+    name: Informe de calidad de los datos
+    description: Los defectos, valores ausentes, valores atípicos y *data smells* encontrados, cada uno vinculado
+      a la comprobación que lo detectó.
+  - id: data-requirements-specification
+    type: information-item
+    external: false
+    name: Especificación de requisitos de datos
+    description: Los valores, formatos, calidad y metadatos esperados de los datos que necesita el sistema.
+  - id: dataset-partitions
+    type: artifact
+    external: false
+    name: Particiones del conjunto de datos
+    description: Los conjuntos de entrenamiento, validación y prueba.
+  - id: decommissioning-record
+    type: record
+    external: false
+    name: Registro de puesta fuera de servicio
+    description: Los desencadenantes, el alcance, el destino de cada activo y las acciones realizadas.
+  - id: deployment-artifacts
+    type: artifact
+    external: false
+    name: Artefactos de despliegue
+    description: El modelo empaquetado, la entrada en el registro y la instancia en producción.
+  - id: deployment-record
+    type: record
+    external: false
+    name: Registro de despliegue
+    description: Las configuraciones, las versiones y las desviaciones respecto al plan.
+  - id: design-baseline
+    type: information-item
+    external: false
+    name: Línea base del diseño
+    description: El diseño acordado de los componentes, las interfaces y las estructuras de gestión de datos y
+      modelos, con su justificación y su trazabilidad.
+  - id: enriched-dataset
+    type: artifact
+    external: false
+    name: Conjunto de datos enriquecido
+    description: El conjunto de datos con fuentes integradas, características derivadas y muestras aumentadas.
+  - id: evaluation-framework
+    type: information-item
+    external: false
+    name: Marco de evaluación
+    description: Las métricas de datos y de modelo, las líneas base y los benchmarks utilizados para la evaluación.
+  - id: exploratory-data-analysis-report
+    type: information-item
+    external: false
+    name: Informe de análisis exploratorio de datos
+    description: Las características estadísticas, visualizaciones, patrones y relaciones encontrados en los datos.
+  - id: integrated-system
+    type: artifact
+    external: false
+    name: Sistema integrado
+    description: El software con el modelo incorporado, incluidas las interfaces adaptadas y las salvaguardas.
+  - id: integration-record
+    type: record
+    external: false
+    name: Registro de integración
+    description: Los cambios en el código, las interfaces, las salvaguardas y los vínculos de trazabilidad entre
+      el modelo y los componentes del sistema.
+  - id: labeled-dataset
+    type: artifact
+    external: false
+    name: Conjunto de datos etiquetado
+    description: El conjunto de datos con valores objetivo o categorías asignados a cada muestra.
+  - id: live-model-outputs
+    type: artifact
+    external: false
+    name: Salidas del modelo en producción
+    description: Las predicciones servidas sobre datos de producción.
+  - id: maintenance-records
+    type: record
+    external: false
+    name: Registros de mantenimiento
+    description: Las acciones, los resultados, las tendencias y el linaje del modelo.
+  - id: maintenance-requests
+    type: information-item
+    external: false
+    name: Solicitudes de mantenimiento
+    description: Los problemas que los procedimientos operativos no pueden resolver.
+  - id: model-artifact
+    type: artifact
+    external: false
+    name: Artefacto del modelo
+    description: El modelo ajustado, con sus medidas de transparencia.
+  - id: model-optimization-record
+    type: record
+    external: false
+    name: Registro de optimización del modelo
+    description: La estrategia de búsqueda, las configuraciones probadas, los resultados de validación y las decisiones.
+  - id: model-selection-record
+    type: record
+    external: false
+    name: Registro de selección del modelo
+    description: Las técnicas candidatas, su comparación, la técnica seleccionada y su justificación.
+  - id: model-training-record
+    type: record
+    external: false
+    name: Registro de entrenamiento del modelo
+    description: Las configuraciones, las semillas aleatorias, los procedimientos y los resultados del entrenamiento.
+  - id: monitoring-record
+    type: record
+    external: false
+    name: Registro de monitorización
+    description: Los indicadores supervisados, las observaciones, los incidentes y las responsabilidades.
+  - id: operation-records
+    type: record
+    external: false
+    name: Registros de operación
+    description: El rendimiento del servicio, el uso de recursos, los incidentes y las solicitudes.
+  - id: operational-procedures
+    type: information-item
+    external: false
+    name: Procedimientos operativos
+    description: Los manuales de operación, los procedimientos de contingencia y la documentación de usuario.
+  - id: optimized-model-configuration
+    type: artifact
+    external: false
+    name: Configuración optimizada del modelo
+    description: Los hiperparámetros y la configuración seleccionados para la siguiente versión del modelo.
+  - id: raw-dataset
+    type: artifact
+    external: false
+    name: Conjunto de datos en bruto
+    description: Los datos extraídos almacenados en un área de preparación.
+  - id: reporting-templates
+    type: information-item
+    external: false
+    name: Plantillas de informe
+    description: Formatos normalizados para informar de las métricas y hacer su seguimiento.
+  - id: solution-class-selection-record
+    type: record
+    external: false
+    name: Registro de selección de la clase de solución
+    description: Las clases de solución comparadas, la seleccionada y su justificación.
+  - id: stakeholder-list
+    type: information-item
+    external: true
+    name: Lista de partes interesadas
+    description: Una lista inicial de las partes con interés en el sistema.
+  - id: stakeholder-requirements-specification
+    type: information-item
+    external: false
+    name: Especificación de requisitos de las partes interesadas
+    description: Los requisitos de las partes interesadas acordados y priorizados, con su contexto de uso y su
+      trazabilidad.
+  - id: system-analysis-report
+    type: information-item
+    external: false
+    name: Informe de análisis del sistema
+    description: Los modelos analíticos, los diagramas de flujo de datos y las evaluaciones de riesgos que dan
+      soporte a las decisiones de diseño.
+  - id: system-architecture-documentation
+    type: information-item
+    external: false
+    name: Documentación de la arquitectura del sistema
+    description: La descripción de la arquitectura, con diagramas de flujo de datos y de modelos y registros de
+      decisiones.
+  - id: system-codebase
+    type: artifact
+    external: true
+    name: Código fuente del sistema
+    description: El código fuente existente del sistema software.
+  - id: system-requirements-specification
+    type: information-item
+    external: false
+    name: Especificación de requisitos del sistema
+    description: Los requisitos funcionales, de rendimiento, de calidad y de interfaz del sistema, con su trazabilidad.
+  - id: system-validation-report
+    type: information-item
+    external: false
+    name: Informe de validación del sistema
+    description: Las pruebas realizadas, los resultados y los problemas identificados.
+  - id: system-verification-report
+    type: information-item
+    external: false
+    name: Informe de verificación del sistema
+    description: Los resultados de la verificación funcional, de rendimiento, de tolerancia a fallos y de la
+      preparación operativa, y las no conformidades encontradas.
+  - id: technical-problem-statement
+    type: information-item
+    external: false
+    name: Enunciado técnico del problema
+    description: El problema expresado en términos de datos, con sus criterios de éxito, los riesgos iniciales y
+      el concepto operativo.
+  - id: validation-report
+    type: information-item
+    external: false
+    name: Informe de validación
+    description: Los resultados de rendimiento, el análisis de errores, las comprobaciones de robustez, la
+      comparación con los criterios de éxito y la decisión.

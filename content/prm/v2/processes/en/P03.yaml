@@ -18,49 +18,30 @@ outcomes:
     Traceability from stakeholder needs to system requirements and design is established.
 inputs:
 - workProduct: stakeholder-requirements-specification
-  name: Stakeholder Requirements Specification
-  description: The agreed stakeholder requirements and their context of use.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: technical-problem-statement
-  name: Technical Problem Statement
-  description: The problem, success criteria, and operational concept.
   serves:
   - a
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Cost and Resource Constraint Record
-  description: >-
-    The estimated computational requirements, training costs, and inference resource limits of the selected
-    solution class.
   serves:
   - c
 outputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: >-
-    The functional, performance, and quality requirements of the system and its technical cost baseline,
-    with their traceability.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: >-
-    The expected values, formats, quality, and metadata of the data the system needs.
   serves:
   - a
   - b
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - b
   - c

@@ -34,8 +34,6 @@ outcomes:
   text: Se registran las no conformidades para su corrección y se trazan hasta los requisitos.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: La aplicación completa con el modelo incorporado.
   serves:
   - b
   - c
@@ -44,9 +42,6 @@ inputs:
   - f
   - g
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: >-
-    Los requisitos funcionales, de rendimiento y de calidad del sistema y su línea base de coste técnico.
   serves:
   - a
   - b
@@ -54,57 +49,32 @@ inputs:
   - e
   - i
 - workProduct: architecture-requirements-specification
-  name: Especificación de requisitos de arquitectura
-  description: >-
-    Los requisitos de interfaz y los indicadores y objetivos de nivel de servicio que la arquitectura debe
-    soportar.
   serves:
   - a
   - b
   - c
 - workProduct: design-baseline
-  name: Línea base del diseño
-  description: >-
-    El diseño acordado de los componentes, las interfaces y las estructuras de gestión de datos y modelos.
   serves:
   - a
   - b
   - i
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: >-
-    La descripción de la arquitectura, con diagramas de flujo de datos y de modelos, registros de decisiones,
-    la gestión de dependencias y los costes de infraestructura previstos.
   serves:
   - d
   - f
   - g
 - workProduct: disaster-recovery-plan
-  name: Plan de recuperación ante desastres
-  description: >-
-    Las estrategias de copia de seguridad, los objetivos de recuperación y los procedimientos de recuperación
-    de los componentes críticos del sistema.
   serves:
   - d
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: >-
-    Las métricas de datos, de modelo, de entrenamiento y de coste, las líneas base y los benchmarks que se
-    usan en la evaluación.
   serves:
   - a
   - c
 - workProduct: reporting-templates
-  name: Plantillas de informe
-  description: Los formatos normalizados para informar de las métricas.
   serves:
   - h
 outputs:
 - workProduct: system-verification-report
-  name: Informe de verificación del sistema
-  description: >-
-    La estrategia de verificación, los resultados de la verificación funcional, de rendimiento, de tolerancia
-    a fallos, del entorno y de la preparación operativa, y las no conformidades encontradas.
   serves:
   - a
   - b

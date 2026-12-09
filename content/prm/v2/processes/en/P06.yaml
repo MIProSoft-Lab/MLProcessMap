@@ -20,26 +20,16 @@ outcomes:
     Relationships between requirements, analytical findings, and architectural decisions are established.
 inputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: >-
-    The functional, performance, and quality requirements of the system and its technical cost baseline.
   serves:
   - a
   - b
   - c
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: >-
-    The expected values, formats, quality, and metadata of the data the system needs.
   serves:
   - a
   - b
 outputs:
 - workProduct: system-analysis-report
-  name: System Analysis Report
-  description: >-
-    The analytical models, data-flow diagrams, data-dependency chains, trade-off studies, and risk assessments
-    that support design decisions.
   serves:
   - a
   - b

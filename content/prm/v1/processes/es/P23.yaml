@@ -30,59 +30,41 @@ outcomes:
     Se elaboran registros de operación que se trazan hasta los requisitos y las decisiones arquitectónicas.
 inputs:
 - workProduct: deployment-artifacts
-  name: Artefactos de despliegue
-  description: El modelo empaquetado y la instancia en producción que se van a operar.
   serves:
   - a
   - b
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: El sistema software en el que está incorporado el modelo.
   serves:
   - b
   - e
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: La modalidad de servicio y la estrategia de respaldo.
   serves:
   - a
   - b
   - e
 - workProduct: monitoring-record
-  name: Registro de monitorización
-  description: La información sobre derivas, rendimiento e incidentes.
   serves:
   - c
   - f
 - workProduct: alerting-configuration
-  name: Configuración de alertas
-  description: Las reglas y los umbrales a los que responden los operadores.
   serves:
   - e
   - f
 outputs:
 - workProduct: live-model-outputs
-  name: Salidas del modelo en producción
-  description: Las predicciones servidas sobre datos de producción.
   serves:
   - b
   - d
 - workProduct: operational-procedures
-  name: Procedimientos operativos
-  description: Los manuales de operación, los procedimientos de contingencia y la documentación de usuario.
   serves:
   - a
   - e
 - workProduct: operation-records
-  name: Registros de operación
-  description: El rendimiento del servicio, el uso de recursos, los incidentes y las solicitudes.
   serves:
   - c
   - f
   - g
 - workProduct: maintenance-requests
-  name: Solicitudes de mantenimiento
-  description: Los problemas que los procedimientos operativos no pueden resolver.
   serves:
   - f
 activities:

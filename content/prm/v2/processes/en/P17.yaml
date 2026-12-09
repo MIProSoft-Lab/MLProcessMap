@@ -22,36 +22,24 @@ outcomes:
   text: A decision on whether the model is ready for integration is made.
 inputs:
 - workProduct: model-artifact
-  name: Model Artifact
-  description: The trained model to be assessed.
   serves:
   - b
   - c
   - d
 - workProduct: dataset-partitions
-  name: Dataset Partitions
-  description: The held-out test set.
   serves:
   - b
   - c
   - d
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: The model-level metrics, baselines, and benchmarks for assessment.
   serves:
   - a
   - e
 - workProduct: reporting-templates
-  name: Reporting Templates
-  description: The standardized formats for reporting metrics.
   serves:
   - e
 outputs:
 - workProduct: validation-report
-  name: Validation Report
-  description: >-
-    The performance results, error analysis, robustness checks and stress tests, comparison with the success
-    criteria, and decision.
   serves:
   - a
   - b

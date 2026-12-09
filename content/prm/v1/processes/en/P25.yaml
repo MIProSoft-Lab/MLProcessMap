@@ -21,30 +21,22 @@ outcomes:
   text: Resources are released and technical ownership is concluded.
 inputs:
 - workProduct: integrated-system
-  name: Integrated System
-  description: The operational components to decommission.
   serves:
   - a
   - b
   - f
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: Deployment and data structure to plan the retirement.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: decommissioning-record
-  name: Decommissioning Record
-  description: Triggers, scope, dispositions, and actions taken.
   serves:
   - a
   - b
   - f
 - workProduct: archived-assets
-  name: Archived Assets
-  description: Data, model artifacts, lineage, and logs kept for reference or audit.
   serves:
   - c
   - d

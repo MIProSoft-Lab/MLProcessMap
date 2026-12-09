@@ -27,41 +27,24 @@ outcomes:
     The management of dependencies between data, models, and software across the lifecycle is defined.
 inputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: >-
-    The functional, performance, and quality requirements of the system and its technical cost baseline.
   serves:
   - a
   - c
   - d
   - e
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: The requirements on the data the system needs.
   serves:
   - b
   - c
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - a
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Cost and Resource Constraint Record
-  description: >-
-    The estimated computational requirements, training costs, and inference resource limits of the selected
-    solution class.
   serves:
   - f
 outputs:
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: >-
-    The architecture description, with data and model flow diagrams, decision logs, dependency management,
-    and expected infrastructure costs.
   serves:
   - a
   - b
@@ -71,10 +54,6 @@ outputs:
   - f
   - g
 - workProduct: disaster-recovery-plan
-  name: Disaster Recovery Plan
-  description: >-
-    The backup strategies, recovery objectives, and recovery procedures for the critical components of
-    the system.
   serves:
   - e
 activities:

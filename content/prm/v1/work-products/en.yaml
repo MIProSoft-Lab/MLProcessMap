@@ -1,0 +1,243 @@
+workProducts:
+  - id: alerting-configuration
+    type: information-item
+    external: false
+    name: Alerting Configuration
+    description: Thresholds, rules, and responses for each alert.
+  - id: archived-assets
+    type: artifact
+    external: false
+    name: Archived Assets
+    description: Data, model artifacts, lineage, and logs kept for reference or audit.
+  - id: business-goals-and-constraints
+    type: information-item
+    external: true
+    name: Business Goals and Constraints
+    description: The organizational objectives and the limits within which they have to be met.
+  - id: cleaned-dataset
+    type: artifact
+    external: false
+    name: Cleaned Dataset
+    description: The verified data with issues resolved.
+  - id: data-catalog
+    type: information-item
+    external: false
+    name: Data Catalog
+    description: The inventory of internal and external sources, with their quality assessments and legal and
+      ethical reviews.
+  - id: data-cleaning-record
+    type: record
+    external: false
+    name: Data Cleaning Record
+    description: A log of transformations applied, tools used, traceability links between raw and cleaned data,
+      and unresolved quality issues.
+  - id: data-collection-record
+    type: record
+    external: false
+    name: Data Collection Record
+    description: The data mapping, metadata, extraction logs, and monitoring information, with the decisions and
+      parameters of the collection.
+  - id: data-enrichment-record
+    type: record
+    external: false
+    name: Data Enrichment Record
+    description: The enrichment strategy, the operations applied, the conflicts resolved, and the provenance of
+      each feature.
+  - id: data-labeling-record
+    type: record
+    external: false
+    name: Data Labeling Record
+    description: The labeling guidelines, annotator metadata, quality control results, and process configuration.
+  - id: data-landscape-assessment
+    type: information-item
+    external: false
+    name: Data Landscape Assessment
+    description: The viability of a data-driven solution given the available data and resources.
+  - id: data-quality-report
+    type: information-item
+    external: false
+    name: Data Quality Report
+    description: The defects, missing values, outliers, and data smells found, each linked to the check that detected it.
+  - id: data-requirements-specification
+    type: information-item
+    external: false
+    name: Data Requirements Specification
+    description: The expected values, formats, quality, and metadata of the data the system needs.
+  - id: dataset-partitions
+    type: artifact
+    external: false
+    name: Dataset Partitions
+    description: The training, validation, and test sets.
+  - id: decommissioning-record
+    type: record
+    external: false
+    name: Decommissioning Record
+    description: Triggers, scope, dispositions, and actions taken.
+  - id: deployment-artifacts
+    type: artifact
+    external: false
+    name: Deployment Artifacts
+    description: Packaged model, registry entry, and live instance.
+  - id: deployment-record
+    type: record
+    external: false
+    name: Deployment Record
+    description: Configurations, versions, and divergences from the plan.
+  - id: design-baseline
+    type: information-item
+    external: false
+    name: Design Baseline
+    description: The agreed design of components, interfaces, and data and model management structures, with its
+      rationale and traceability.
+  - id: enriched-dataset
+    type: artifact
+    external: false
+    name: Enriched Dataset
+    description: The dataset with integrated sources, engineered features, and augmented samples.
+  - id: evaluation-framework
+    type: information-item
+    external: false
+    name: Evaluation Framework
+    description: The data-level and model-level metrics, baselines, and benchmarks used for assessment.
+  - id: exploratory-data-analysis-report
+    type: information-item
+    external: false
+    name: Exploratory Data Analysis Report
+    description: The statistical characteristics, visualizations, patterns, and relationships found in the data.
+  - id: integrated-system
+    type: artifact
+    external: false
+    name: Integrated System
+    description: The software with the model embedded, including adapted interfaces and safeguards.
+  - id: integration-record
+    type: record
+    external: false
+    name: Integration Record
+    description: The code changes, interfaces, safeguards, and traceability links between the model and system components.
+  - id: labeled-dataset
+    type: artifact
+    external: false
+    name: Labeled Dataset
+    description: The dataset with target values or categories assigned to each sample.
+  - id: live-model-outputs
+    type: artifact
+    external: false
+    name: Live Model Outputs
+    description: Predictions served on production data.
+  - id: maintenance-records
+    type: record
+    external: false
+    name: Maintenance Records
+    description: Actions, outcomes, trends, and model lineage.
+  - id: maintenance-requests
+    type: information-item
+    external: false
+    name: Maintenance Requests
+    description: Issues that operating procedures cannot resolve.
+  - id: model-artifact
+    type: artifact
+    external: false
+    name: Model Artifact
+    description: The fitted model, with its transparency measures.
+  - id: model-optimization-record
+    type: record
+    external: false
+    name: Model Optimization Record
+    description: The search strategy, configurations tested, validation results, and decisions.
+  - id: model-selection-record
+    type: record
+    external: false
+    name: Model Selection Record
+    description: The candidate techniques, their comparison, the technique selected, and the rationale.
+  - id: model-training-record
+    type: record
+    external: false
+    name: Model Training Record
+    description: The configurations, random seeds, procedures, and results of training.
+  - id: monitoring-record
+    type: record
+    external: false
+    name: Monitoring Record
+    description: Tracked indicators, observations, incidents, and responsibilities.
+  - id: operation-records
+    type: record
+    external: false
+    name: Operation Records
+    description: Service performance, resource use, incidents, and requests.
+  - id: operational-procedures
+    type: information-item
+    external: false
+    name: Operational Procedures
+    description: Runbooks, contingency procedures, and user documentation.
+  - id: optimized-model-configuration
+    type: artifact
+    external: false
+    name: Optimized Model Configuration
+    description: The hyperparameters and settings selected for the next version of the model.
+  - id: raw-dataset
+    type: artifact
+    external: false
+    name: Raw Dataset
+    description: The extracted data stored in a staging area.
+  - id: reporting-templates
+    type: information-item
+    external: false
+    name: Reporting Templates
+    description: Standardized formats for reporting and tracking metrics.
+  - id: solution-class-selection-record
+    type: record
+    external: false
+    name: Solution Class Selection Record
+    description: The solution classes compared, the one selected, and the rationale.
+  - id: stakeholder-list
+    type: information-item
+    external: true
+    name: Stakeholder List
+    description: An initial list of the parties with an interest in the system.
+  - id: stakeholder-requirements-specification
+    type: information-item
+    external: false
+    name: Stakeholder Requirements Specification
+    description: The agreed and prioritized stakeholder requirements, with their context of use and traceability.
+  - id: system-analysis-report
+    type: information-item
+    external: false
+    name: System Analysis Report
+    description: The analytical models, data-flow diagrams, and risk assessments that support design decisions.
+  - id: system-architecture-documentation
+    type: information-item
+    external: false
+    name: System Architecture Documentation
+    description: The architecture description, with data and model flow diagrams and decision logs.
+  - id: system-codebase
+    type: artifact
+    external: true
+    name: System Codebase
+    description: The existing source code of the software system.
+  - id: system-requirements-specification
+    type: information-item
+    external: false
+    name: System Requirements Specification
+    description: The functional, performance, quality, and interface requirements of the system, with their traceability.
+  - id: system-validation-report
+    type: information-item
+    external: false
+    name: System Validation Report
+    description: Tests performed, results, and identified issues.
+  - id: system-verification-report
+    type: information-item
+    external: false
+    name: System Verification Report
+    description: The results of functional, performance, fault tolerance, and operational readiness verification,
+      and the non-conformances found.
+  - id: technical-problem-statement
+    type: information-item
+    external: false
+    name: Technical Problem Statement
+    description: The problem expressed in data terms, with its success criteria, early risks, and operational concept.
+  - id: validation-report
+    type: information-item
+    external: false
+    name: Validation Report
+    description: The performance results, error analysis, robustness checks, comparison with the success criteria,
+      and decision.

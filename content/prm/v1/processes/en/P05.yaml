@@ -18,25 +18,17 @@ outcomes:
     Traceability between design elements, requirements, and verification is established.
 inputs:
 - workProduct: system-analysis-report
-  name: System Analysis Report
-  description: The results of the analyses and trade-offs that inform the design decisions.
   serves:
   - a
   - b
   - c
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: The functional, performance, quality, and interface requirements of the system.
   serves:
   - a
   - c
   - d
 outputs:
 - workProduct: design-baseline
-  name: Design Baseline
-  description: >-
-    The agreed design of components, interfaces, and data and model management structures, with its rationale
-    and traceability.
   serves:
   - a
   - b

@@ -25,24 +25,16 @@ outcomes:
   text: Se establecen las relaciones entre los requisitos de datos y las fuentes.
 inputs:
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los valores, formatos, calidad y metadatos esperados de los datos que necesita el sistema.
   serves:
   - a
   - d
   - e
 - workProduct: data-landscape-assessment
-  name: Evaluación del panorama de datos
-  description: La viabilidad de una solución basada en datos según los datos y los recursos disponibles.
   serves:
   - b
   - d
 outputs:
 - workProduct: data-catalog
-  name: Catálogo de datos
-  description: >-
-    El inventario de fuentes internas y externas, con su correspondencia con los requisitos de datos, el
-    estado de su documentación, las evaluaciones de calidad y las revisiones legales y éticas.
   serves:
   - a
   - b

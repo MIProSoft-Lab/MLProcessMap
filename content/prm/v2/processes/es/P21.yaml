@@ -34,45 +34,28 @@ outcomes:
     interesadas.
 inputs:
 - workProduct: deployment-artifacts
-  name: Artefactos de despliegue
-  description: El modelo empaquetado, la entrada en el registro y la instancia en producción.
   serves:
   - b
   - c
   - e
 - workProduct: stakeholder-requirements-specification
-  name: Especificación de requisitos de las partes interesadas
-  description: >-
-    Los requisitos de las partes interesadas acordados y priorizados, con su contexto de uso y su trazabilidad.
   serves:
   - a
   - c
   - e
   - h
 - workProduct: technical-problem-statement
-  name: Enunciado técnico del problema
-  description: >-
-    El problema expresado en términos de datos, con sus criterios de éxito, los riesgos iniciales y el
-    concepto operativo.
   serves:
   - a
   - d
 - workProduct: system-verification-report
-  name: Informe de verificación del sistema
-  description: Los resultados de la verificación y las no conformidades encontradas.
   serves:
   - a
 - workProduct: reporting-templates
-  name: Plantillas de informe
-  description: Los formatos normalizados para informar de las métricas.
   serves:
   - f
 outputs:
 - workProduct: system-validation-report
-  name: Informe de validación del sistema
-  description: >-
-    La estrategia de validación, los resultados obtenidos en condiciones de operación y frente a los objetivos
-    de negocio, la evaluación de la adecuación al uso, las anomalías encontradas y la decisión de aceptación.
   serves:
   - a
   - b

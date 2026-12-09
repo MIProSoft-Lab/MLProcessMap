@@ -21,55 +21,35 @@ outcomes:
     Es produeix un Registre d'optimització del model que documenta les estratègies de cerca i les decisions.
 inputs:
 - workProduct: model-artifact
-  name: Artefacte del model
-  description: El model entrenat que s'ha de millorar.
   serves:
   - a
   - c
   - d
 - workProduct: dataset-partitions
-  name: Particions del conjunt de dades
-  description: Els conjunts d'entrenament, de validació i de prova.
   serves:
   - a
   - b
   - d
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades, de model, d'entrenament i de cost, les línies de base i els bancs de proves que
-    s'empren per a l'avaluació.
   serves:
   - a
   - b
 - workProduct: model-optimization-record
-  name: Registre d'optimització del model
-  description: >-
-    L'estratègia de cerca, les configuracions provades, els resultats de validació i les decisions de les
-    iteracions anteriors.
   serves:
   - a
   - b
   optional: true
 - workProduct: architecture-requirements-specification
-  name: Especificació de requisits d'arquitectura
-  description: >-
-    Els requisits d'interfície i els indicadors i objectius de nivell de servei que l'arquitectura ha de
-    suportar.
   serves:
   - a
 outputs:
 - workProduct: optimized-model-configuration
-  name: Configuració optimitzada del model
-  description: Els hiperparàmetres i la configuració seleccionats per a la versió següent del model.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: model-optimization-record
-  name: Registre d'optimització del model
-  description: L'estratègia de cerca, les configuracions provades, els resultats de validació i les decisions.
   serves:
   - b
   - e

@@ -18,47 +18,28 @@ outcomes:
   text: Metrics and benchmarks are traceable and comparable across the lifecycle.
 inputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: >-
-    The functional, performance, and quality requirements of the system and its technical cost baseline.
   serves:
   - a
   - b
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: >-
-    The expected values, formats, quality, and metadata of the data the system needs.
   serves:
   - a
   - b
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - a
   - b
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Cost and Resource Constraint Record
-  description: >-
-    The estimated computational requirements, training costs, and inference resource limits of the selected
-    solution class.
   serves:
   - b
 outputs:
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: >-
-    The data-level, model-level, training, and cost metrics, baselines, and benchmarks used for assessment.
   serves:
   - a
   - b
   - c
 - workProduct: reporting-templates
-  name: Reporting Templates
-  description: Standardized formats for reporting and tracking metrics.
   serves:
   - c
 activities:

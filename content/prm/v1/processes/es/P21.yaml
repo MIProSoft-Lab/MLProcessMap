@@ -27,29 +27,21 @@ outcomes:
     identificados.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: La aplicación con el modelo, que se va a probar.
   serves:
   - b
   - d
   - e
   - f
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: Las métricas, las líneas base y los umbrales para juzgar los resultados.
   serves:
   - a
   - c
   - d
 - workProduct: reporting-templates
-  name: Plantillas de informe
-  description: Los formatos normalizados para registrar los resultados.
   serves:
   - g
 outputs:
 - workProduct: system-validation-report
-  name: Informe de validación del sistema
-  description: Las pruebas realizadas, los resultados y los problemas identificados.
   serves:
   - a
   - b

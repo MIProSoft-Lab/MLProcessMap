@@ -23,8 +23,6 @@ outcomes:
     A Monitoring Record documenting indicators, alerts, and response procedures is produced.
 inputs:
 - workProduct: live-model-outputs
-  name: Live Model Outputs
-  description: Predictions on live data, logged with their inputs.
   serves:
   - a
   - b
@@ -32,8 +30,6 @@ inputs:
   - d
 outputs:
 - workProduct: monitoring-record
-  name: Monitoring Record
-  description: Tracked indicators, observations, incidents, and responsibilities.
   serves:
   - a
   - b
@@ -41,8 +37,6 @@ outputs:
   - d
   - f
 - workProduct: alerting-configuration
-  name: Alerting Configuration
-  description: Thresholds, rules, and responses for each alert.
   serves:
   - e
 activities:

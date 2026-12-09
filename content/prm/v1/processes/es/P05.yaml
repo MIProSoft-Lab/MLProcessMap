@@ -19,25 +19,17 @@ outcomes:
   text: Se establece la trazabilidad entre los elementos de diseño, los requisitos y la verificación.
 inputs:
 - workProduct: system-analysis-report
-  name: Informe de análisis del sistema
-  description: Los resultados de los análisis y compromisos que fundamentan las decisiones de diseño.
   serves:
   - a
   - b
   - c
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: Los requisitos funcionales, de rendimiento, de calidad y de interfaz del sistema.
   serves:
   - a
   - c
   - d
 outputs:
 - workProduct: design-baseline
-  name: Línea base del diseño
-  description: >-
-    El diseño acordado de los componentes, las interfaces y las estructuras de gestión de datos y modelos,
-    con su justificación y su trazabilidad.
   serves:
   - a
   - b

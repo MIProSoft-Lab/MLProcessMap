@@ -21,24 +21,18 @@ outcomes:
     A Model Optimization Record documenting search strategies and decisions is produced.
 inputs:
 - workProduct: model-artifact
-  name: Model Artifact
-  description: The trained model to be improved.
   serves:
   - a
   - c
   - d
 outputs:
 - workProduct: optimized-model-configuration
-  name: Optimized Model Configuration
-  description: The hyperparameters and settings selected for the next version of the model.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: model-optimization-record
-  name: Model Optimization Record
-  description: The search strategy, configurations tested, validation results, and decisions.
   serves:
   - b
   - e

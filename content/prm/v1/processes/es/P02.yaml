@@ -28,23 +28,16 @@ outcomes:
     del sistema.
 inputs:
 - workProduct: technical-problem-statement
-  name: Enunciado técnico del problema
-  description: El problema, los criterios de éxito y el concepto operativo.
   serves:
   - b
   - c
   - d
 - workProduct: stakeholder-list
-  name: Lista de partes interesadas
-  description: Una lista inicial de las partes con interés en el sistema.
   serves:
   - a
   - h
 outputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificación de requisitos de las partes interesadas
-  description: >-
-    Los requisitos de las partes interesadas acordados y priorizados, con su contexto de uso y su trazabilidad.
   serves:
   - a
   - b

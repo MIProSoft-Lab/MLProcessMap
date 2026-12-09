@@ -17,22 +17,14 @@ outcomes:
   text: A Data Collection Record documenting decisions and parameters is produced.
 inputs:
 - workProduct: data-catalog
-  name: Data Catalog
-  description: The identified sources to connect to, with their access conditions and metadata.
   serves:
   - a
   - b
 outputs:
 - workProduct: raw-dataset
-  name: Raw Dataset
-  description: The extracted data stored in a staging area.
   serves:
   - a
 - workProduct: data-collection-record
-  name: Data Collection Record
-  description: >-
-    The data mapping, metadata, extraction logs, and monitoring information, with the decisions and parameters
-    of the collection.
   serves:
   - b
   - c

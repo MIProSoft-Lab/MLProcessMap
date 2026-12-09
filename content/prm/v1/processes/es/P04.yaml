@@ -20,24 +20,17 @@ outcomes:
   text: Se definen los mecanismos de reentrenamiento y de monitorización.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: Los requisitos funcionales, de rendimiento, de calidad y de interfaz del sistema.
   serves:
   - a
   - c
   - d
   - e
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los requisitos sobre los datos que necesita el sistema.
   serves:
   - b
   - c
 outputs:
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: >-
-    La descripción de la arquitectura, con diagramas de flujo de datos y de modelos y registros de decisiones.
   serves:
   - a
   - b

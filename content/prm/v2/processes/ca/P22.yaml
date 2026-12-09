@@ -25,39 +25,25 @@ outcomes:
     resposta.
 inputs:
 - workProduct: live-model-outputs
-  name: Sortides del model en producció
-  description: Les prediccions amb dades reals, registrades juntament amb les seves entrades.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades, de model, d'entrenament i de cost, les línies de base i els bancs de proves que
-    s'empren per a l'avaluació.
   serves:
   - a
   - b
   - e
 - workProduct: architecture-requirements-specification
-  name: Especificació de requisits d'arquitectura
-  description: >-
-    Els requisits d'interfície i els indicadors i objectius de nivell de servei que l'arquitectura ha de
-    suportar.
   serves:
   - d
   - e
 - workProduct: system-validation-report
-  name: Informe de validació del sistema
-  description: Els resultats obtinguts en condicions d'operació i la decisió d'acceptació.
   serves:
   - b
 outputs:
 - workProduct: monitoring-record
-  name: Registre de monitoratge
-  description: Els indicadors seguits, les observacions, les incidències i les responsabilitats.
   serves:
   - a
   - b
@@ -65,8 +51,6 @@ outputs:
   - d
   - f
 - workProduct: alerting-configuration
-  name: Configuració d'alertes
-  description: Els llindars, les regles i les respostes de cada alerta.
   serves:
   - e
 activities:

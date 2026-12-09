@@ -20,49 +20,30 @@ outcomes:
     el disseny.
 inputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificació de requisits de les parts interessades
-  description: Els requisits acordats de les parts interessades i el seu context d'ús.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: technical-problem-statement
-  name: Enunciat tècnic del problema
-  description: El problema, els criteris d'èxit i el concepte operacional.
   serves:
   - a
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Registre de restriccions de cost i recursos
-  description: >-
-    Els requisits computacionals estimats, els costs d'entrenament i els límits de recursos d'inferència de la
-    classe de solució escollida.
   serves:
   - c
 outputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: >-
-    Els requisits funcionals, de rendiment i de qualitat del sistema i la seva línia de base de cost tècnic, amb
-    la seva traçabilitat.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: >-
-    Els valors esperats, els formats, la qualitat i les metadades de les dades que necessita el sistema.
   serves:
   - a
   - b
 - workProduct: architecture-requirements-specification
-  name: Especificació de requisits d'arquitectura
-  description: >-
-    Els requisits d'interfície i els indicadors i objectius de nivell de servei que l'arquitectura ha de
-    suportar.
   serves:
   - b
   - c

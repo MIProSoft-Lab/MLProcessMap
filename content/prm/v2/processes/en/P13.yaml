@@ -21,26 +21,17 @@ outcomes:
     A Data Labeling Record documenting the complete labeling process and configuration is produced.
 inputs:
 - workProduct: enriched-dataset
-  name: Enriched Dataset
-  description: The dataset prepared for annotation.
   serves:
   - a
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: The requirements defining the target values.
   serves:
   - a
   - b
 outputs:
 - workProduct: labeled-dataset
-  name: Labeled Dataset
-  description: The dataset with target values or categories assigned to each sample.
   serves:
   - a
 - workProduct: data-labeling-record
-  name: Data Labeling Record
-  description: >-
-    The labeling guidelines, annotator metadata, quality control results, and process configuration.
   serves:
   - b
   - c

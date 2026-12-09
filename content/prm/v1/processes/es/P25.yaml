@@ -22,32 +22,22 @@ outcomes:
   text: Se liberan los recursos y se da por concluida la titularidad técnica.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: Los componentes operativos que se van a poner fuera de servicio.
   serves:
   - a
   - b
   - f
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: La estructura de despliegue y de datos para planificar la retirada.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: decommissioning-record
-  name: Registro de puesta fuera de servicio
-  description: Los desencadenantes, el alcance, el destino de cada activo y las acciones realizadas.
   serves:
   - a
   - b
   - f
 - workProduct: archived-assets
-  name: Activos archivados
-  description: >-
-    Los datos, los artefactos del modelo, el linaje y los registros que se conservan como referencia o
-    para auditoría.
   serves:
   - c
   - d

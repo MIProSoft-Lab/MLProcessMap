@@ -27,41 +27,24 @@ outcomes:
     Se define la gestión de las dependencias entre datos, modelos y software a lo largo del ciclo de vida.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: >-
-    Los requisitos funcionales, de rendimiento y de calidad del sistema y su línea base de coste técnico.
   serves:
   - a
   - c
   - d
   - e
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los requisitos sobre los datos que necesita el sistema.
   serves:
   - b
   - c
 - workProduct: architecture-requirements-specification
-  name: Especificación de requisitos de arquitectura
-  description: >-
-    Los requisitos de interfaz y los indicadores y objetivos de nivel de servicio que la arquitectura debe
-    soportar.
   serves:
   - a
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Registro de restricciones de coste y recursos
-  description: >-
-    Los requisitos computacionales estimados, los costes de entrenamiento y los límites de recursos de
-    inferencia de la clase de solución seleccionada.
   serves:
   - f
 outputs:
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: >-
-    La descripción de la arquitectura, con diagramas de flujo de datos y de modelos, registros de decisiones,
-    la gestión de dependencias y los costes de infraestructura previstos.
   serves:
   - a
   - b
@@ -71,10 +54,6 @@ outputs:
   - f
   - g
 - workProduct: disaster-recovery-plan
-  name: Plan de recuperación ante desastres
-  description: >-
-    Las estrategias de copia de seguridad, los objetivos de recuperación y los procedimientos de recuperación
-    de los componentes críticos del sistema.
   serves:
   - e
 activities:

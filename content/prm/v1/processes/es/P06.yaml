@@ -17,17 +17,11 @@ outcomes:
     Se establecen las relaciones entre los requisitos, los resultados analíticos y las decisiones arquitectónicas.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: Los comportamientos y las restricciones del sistema definidos.
   serves:
   - a
   - c
 outputs:
 - workProduct: system-analysis-report
-  name: Informe de análisis del sistema
-  description: >-
-    Los modelos analíticos, los diagramas de flujo de datos y las evaluaciones de riesgos que dan soporte
-    a las decisiones de diseño.
   serves:
   - a
   - b

@@ -17,30 +17,20 @@ outcomes:
   text: S'estableix la traçabilitat entre el problema, els KPI i la justificació de la solució.
 inputs:
 - workProduct: business-goals-and-constraints
-  name: Objectius i restriccions del negoci
-  description: Els objectius de l'organització i els límits dins els quals s'han d'assolir.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: technical-problem-statement
-  name: Enunciat tècnic del problema
-  description: >-
-    El problema expressat en termes de dades, amb els criteris d'èxit, els riscs inicials i el concepte
-    operacional.
   serves:
   - a
   - c
 - workProduct: solution-class-selection-record
-  name: Registre de selecció de la classe de solució
-  description: Les classes de solució comparades, l'escollida i la justificació.
   serves:
   - b
   - c
 - workProduct: data-landscape-assessment
-  name: Avaluació del panorama de dades
-  description: La viabilitat d'una solució basada en dades segons les dades i els recursos disponibles.
   serves:
   - a
   - b

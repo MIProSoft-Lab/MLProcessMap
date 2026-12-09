@@ -25,42 +25,26 @@ outcomes:
     Traceability between profiling results and future cleaning actions is established.
 inputs:
 - workProduct: raw-dataset
-  name: Raw Dataset
-  description: The data collected in the staging area.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: >-
-    The expected values, formats, quality, and metadata of the data the system needs.
   serves:
   - b
   - c
 - workProduct: data-collection-record
-  name: Data Collection Record
-  description: >-
-    The data mapping, unique identifiers, metadata, extraction logs, and monitoring information, with
-    the decisions and parameters of the collection.
   serves:
   - a
   - b
 outputs:
 - workProduct: exploratory-data-analysis-report
-  name: Exploratory Data Analysis Report
-  description: >-
-    The statistical characteristics, visualizations, patterns, and relationships found in the data.
   serves:
   - a
   - d
   - e
 - workProduct: data-quality-report
-  name: Data Quality Report
-  description: >-
-    The defects, missing values, outliers, and data smells found, each linked to the check that detected
-    it.
   serves:
   - b
   - c

@@ -22,43 +22,29 @@ outcomes:
   text: S'estableix la traçabilitat entre el model i els components del sistema.
 inputs:
 - workProduct: model-artifact
-  name: Artefacte del model
-  description: El model aprovat per al seu ús.
   serves:
   - a
 - workProduct: system-codebase
-  name: Codi font del sistema
-  description: El codi font existent del sistema de programari.
   serves:
   - a
   - b
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: L'estructura del sistema, inclosa la disposició per tolerar sortides incorrectes.
   serves:
   - a
   - c
   - e
 - workProduct: design-baseline
-  name: Línia de base del disseny
-  description: El disseny dels components i les interfícies a través dels quals es connecta el model.
   serves:
   - a
   - b
   - e
 outputs:
 - workProduct: integrated-system
-  name: Sistema integrat
-  description: El programari amb el model incorporat, incloses les interfícies adaptades i les salvaguardes.
   serves:
   - a
   - b
   - c
 - workProduct: integration-record
-  name: Registre d'integració
-  description: >-
-    Els canvis de codi, les interfícies, les salvaguardes i els enllaços de traçabilitat entre el model
-    i els components del sistema.
   serves:
   - d
   - e

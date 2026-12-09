@@ -25,8 +25,6 @@ outcomes:
     Se establece la trazabilidad entre los resultados del perfilado y las futuras acciones de limpieza.
 inputs:
 - workProduct: raw-dataset
-  name: Conjunto de datos en bruto
-  description: Los datos recopilados en el área de preparación.
   serves:
   - a
   - b
@@ -34,18 +32,11 @@ inputs:
   - d
 outputs:
 - workProduct: exploratory-data-analysis-report
-  name: Informe de análisis exploratorio de datos
-  description: >-
-    Las características estadísticas, visualizaciones, patrones y relaciones encontrados en los datos.
   serves:
   - a
   - d
   - e
 - workProduct: data-quality-report
-  name: Informe de calidad de los datos
-  description: >-
-    Los defectos, valores ausentes, valores atípicos y *data smells* encontrados, cada uno vinculado a
-    la comprobación que lo detectó.
   serves:
   - b
   - c

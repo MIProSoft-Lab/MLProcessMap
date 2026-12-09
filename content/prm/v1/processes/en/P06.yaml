@@ -17,16 +17,11 @@ outcomes:
     Relationships between requirements, analytical findings, and architectural decisions are established.
 inputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: The defined system behaviors and constraints.
   serves:
   - a
   - c
 outputs:
 - workProduct: system-analysis-report
-  name: System Analysis Report
-  description: >-
-    The analytical models, data-flow diagrams, and risk assessments that support design decisions.
   serves:
   - a
   - b

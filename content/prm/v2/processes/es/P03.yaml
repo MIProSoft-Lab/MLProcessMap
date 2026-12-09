@@ -20,48 +20,30 @@ outcomes:
     diseño del sistema.
 inputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificación de requisitos de las partes interesadas
-  description: Los requisitos de las partes interesadas acordados y su contexto de uso.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: technical-problem-statement
-  name: Enunciado técnico del problema
-  description: El problema, los criterios de éxito y el concepto operativo.
   serves:
   - a
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Registro de restricciones de coste y recursos
-  description: >-
-    Los requisitos computacionales estimados, los costes de entrenamiento y los límites de recursos de
-    inferencia de la clase de solución seleccionada.
   serves:
   - c
 outputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: >-
-    Los requisitos funcionales, de rendimiento y de calidad del sistema y su línea base de coste técnico, con
-    su trazabilidad.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los valores, formatos, calidad y metadatos esperados de los datos que necesita el sistema.
   serves:
   - a
   - b
 - workProduct: architecture-requirements-specification
-  name: Especificación de requisitos de arquitectura
-  description: >-
-    Los requisitos de interfaz y los indicadores y objetivos de nivel de servicio que la arquitectura debe
-    soportar.
   serves:
   - b
   - c

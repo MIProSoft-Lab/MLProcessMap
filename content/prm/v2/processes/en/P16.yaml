@@ -21,53 +21,35 @@ outcomes:
     A Model Optimization Record documenting search strategies and decisions is produced.
 inputs:
 - workProduct: model-artifact
-  name: Model Artifact
-  description: The trained model to be improved.
   serves:
   - a
   - c
   - d
 - workProduct: dataset-partitions
-  name: Dataset Partitions
-  description: The training, validation, and test sets.
   serves:
   - a
   - b
   - d
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: >-
-    The data-level, model-level, training, and cost metrics, baselines, and benchmarks used for assessment.
   serves:
   - a
   - b
 - workProduct: model-optimization-record
-  name: Model Optimization Record
-  description: >-
-    The search strategy, configurations tested, validation results, and decisions of previous iterations.
   serves:
   - a
   - b
   optional: true
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - a
 outputs:
 - workProduct: optimized-model-configuration
-  name: Optimized Model Configuration
-  description: The hyperparameters and settings selected for the next version of the model.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: model-optimization-record
-  name: Model Optimization Record
-  description: The search strategy, configurations tested, validation results, and decisions.
   serves:
   - b
   - e

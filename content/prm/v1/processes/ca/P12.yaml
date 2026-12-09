@@ -23,27 +23,17 @@ outcomes:
     resultant.
 inputs:
 - workProduct: cleaned-dataset
-  name: Conjunt de dades netejat
-  description: Les dades verificades amb els problemes de qualitat resolts.
   serves:
   - a
 - workProduct: exploratory-data-analysis-report
-  name: Informe d'anàlisi exploratòria de dades
-  description: Les característiques, els patrons i els senyals febles trobats a les dades.
   serves:
   - a
   - d
 outputs:
 - workProduct: enriched-dataset
-  name: Conjunt de dades enriquit
-  description: El conjunt de dades amb fonts integrades, característiques elaborades i mostres augmentades.
   serves:
   - a
 - workProduct: data-enrichment-record
-  name: Registre d'enriquiment de dades
-  description: >-
-    L'estratègia d'enriquiment, les operacions aplicades, els conflictes resolts i la procedència de cada
-    característica.
   serves:
   - b
   - c

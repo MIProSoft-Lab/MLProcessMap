@@ -8,11 +8,11 @@ const listInProse = (items: string[]) => (items.length <= 1 ? items.join('') : `
 export const workProductFlow: Rule = {
   id: 'work-product-flow',
   description:
-    'Every input of a version is an output of one of its processes or comes from outside (external), an external work product is not produced inside, and a work product has one name.',
+    'Every input and output is listed in the work products of its version, every input is an output of one of its processes or comes from outside (external), an external work product is not produced inside, and every work product listed is used.',
   severity: 'error',
   check({ content, report }) {
     for (const version of content.versions) {
-      const workProductsFile = paths.workProducts(version.id);
+      const workProductsFile = paths.workProducts(version.id, defaultLocale);
       const usedWorkProductIds = new Set<string>();
 
       for (const workProduct of content.getWorkProducts(version.id, defaultLocale)) {
@@ -38,24 +38,25 @@ export const workProductFlow: Rule = {
         }
       }
 
-      const firstNaming = new Map<string, { name: string; processId: string }>();
+      const listedIds = new Set(content.workProductEntries(version.id).map((entry) => entry.id));
       for (const processId of content.processIds(version.id)) {
         const process = content.getProcess(version.id, processId, defaultLocale).data;
-        for (const entry of [...process.inputs, ...process.outputs]) {
-          const first = firstNaming.get(entry.workProduct);
-          if (!first) {
-            firstNaming.set(entry.workProduct, { name: entry.name, processId });
-          } else if (first.name !== entry.name) {
+        for (const [kind, entries] of [
+          ['input', process.inputs],
+          ['output', process.outputs],
+        ] as const) {
+          for (const entry of entries) {
+            if (listedIds.has(entry.workProduct)) continue;
             report(
               paths.process(version.id, defaultLocale, processId),
-              `The work product "${entry.workProduct}" is called "${entry.name}" here, but "${first.name}" in ${first.processId}.`,
-              'Use the same name in every process: the site shows a work product under one name.',
+              `The ${kind} "${entry.workProduct}" is not in ${display(workProductsFile)}.`,
+              'Add it there with its type, name and description, or correct the ID.',
             );
           }
         }
       }
 
-      for (const { id: workProductId } of content.workProductMeta(version.id)) {
+      for (const { id: workProductId } of content.workProductEntries(version.id)) {
         if (!usedWorkProductIds.has(workProductId)) {
           report(
             workProductsFile,
@@ -83,7 +84,7 @@ export const workProductDeadEnds: Rule = {
           report(
             paths.process(version.id, defaultLocale, producer.process),
             `The output "${workProduct.name}" is not an input of any process.`,
-            `Add it as an input of the process that uses it, or make ${workProduct.id} a record in ${display(paths.workProducts(version.id))} if it is kept as evidence.`,
+            `Add it as an input of the process that uses it, or make ${workProduct.id} a record in ${display(paths.workProducts(version.id, defaultLocale))} if it is kept as evidence.`,
           );
         }
       }

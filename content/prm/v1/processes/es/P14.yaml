@@ -19,20 +19,14 @@ outcomes:
     Se elabora un Registro de selección del modelo que describe la elección, su justificación y sus restricciones.
 inputs:
 - workProduct: technical-problem-statement
-  name: Enunciado técnico del problema
-  description: El problema y sus criterios de éxito medibles.
   serves:
   - a
   - b
 - workProduct: solution-class-selection-record
-  name: Registro de selección de la clase de solución
-  description: La clase de solución seleccionada y su justificación.
   serves:
   - a
 outputs:
 - workProduct: model-selection-record
-  name: Registro de selección del modelo
-  description: Las técnicas candidatas, su comparación, la técnica seleccionada y su justificación.
   serves:
   - a
   - b

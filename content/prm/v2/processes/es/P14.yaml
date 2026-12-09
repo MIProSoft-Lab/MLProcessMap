@@ -20,47 +20,29 @@ outcomes:
     restricciones.
 inputs:
 - workProduct: technical-problem-statement
-  name: Enunciado técnico del problema
-  description: El problema y sus criterios de éxito medibles.
   serves:
   - a
   - b
 - workProduct: solution-class-selection-record
-  name: Registro de selección de la clase de solución
-  description: La clase de solución seleccionada y su justificación.
   serves:
   - a
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: >-
-    Las métricas de datos, de modelo, de entrenamiento y de coste, las líneas base y los benchmarks que se
-    usan en la evaluación.
   serves:
   - a
   - b
 - workProduct: labeled-dataset
-  name: Conjunto de datos etiquetado
-  description: El conjunto de datos con valores objetivo o categorías asignados a cada muestra.
   serves:
   - b
   - c
 - workProduct: exploratory-data-analysis-report
-  name: Informe de análisis exploratorio de datos
-  description: Las características, patrones y señales débiles encontrados en los datos.
   serves:
   - a
   - b
 - workProduct: cost-and-resource-constraint-record
-  name: Registro de restricciones de coste y recursos
-  description: >-
-    Los requisitos computacionales estimados, los costes de entrenamiento y los límites de recursos de
-    inferencia de la clase de solución seleccionada.
   serves:
   - a
 outputs:
 - workProduct: model-selection-record
-  name: Registro de selección del modelo
-  description: Las técnicas candidatas, su comparación, la técnica seleccionada y su justificación.
   serves:
   - a
   - b

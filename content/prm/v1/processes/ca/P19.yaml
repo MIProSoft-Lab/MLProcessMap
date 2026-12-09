@@ -24,8 +24,6 @@ outcomes:
   text: Les no conformitats es registren per a l'acció correctiva.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrat
-  description: L'aplicació completa amb el model incorporat.
   serves:
   - a
   - b
@@ -33,18 +31,12 @@ inputs:
   - d
   - e
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: Els requisits respecte dels quals es verifica el sistema.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: system-verification-report
-  name: Informe de verificació del sistema
-  description: >-
-    Els resultats de la verificació funcional, de rendiment, de tolerància a fallades i de la preparació
-    operacional, i les no conformitats trobades.
   serves:
   - a
   - b

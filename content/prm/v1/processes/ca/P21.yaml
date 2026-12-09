@@ -26,29 +26,21 @@ outcomes:
     identificats.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrat
-  description: L'aplicació amb el model, que s'ha de provar.
   serves:
   - b
   - d
   - e
   - f
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: Les mètriques, les línies de base i els llindars per jutjar els resultats.
   serves:
   - a
   - c
   - d
 - workProduct: reporting-templates
-  name: Plantilles d'informe
-  description: Els formats normalitzats per registrar els resultats.
   serves:
   - g
 outputs:
 - workProduct: system-validation-report
-  name: Informe de validació del sistema
-  description: Les proves fetes, els resultats i els problemes identificats.
   serves:
   - a
   - b

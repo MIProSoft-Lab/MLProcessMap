@@ -17,24 +17,14 @@ outcomes:
   text: Es produeix un Registre de recollida de dades que documenta les decisions i els paràmetres.
 inputs:
 - workProduct: data-catalog
-  name: Catàleg de dades
-  description: >-
-    L'inventari de fonts internes i externes, amb la seva vinculació als requisits de dades, l'estat de la seva
-    documentació, les avaluacions de qualitat i les revisions legals i ètiques.
   serves:
   - a
   - b
 outputs:
 - workProduct: raw-dataset
-  name: Conjunt de dades en brut
-  description: Les dades extretes emmagatzemades en una àrea de preparació.
   serves:
   - a
 - workProduct: data-collection-record
-  name: Registre de recollida de dades
-  description: >-
-    El mapatge de dades, els identificadors únics, les metadades, els registres d'extracció i la informació de
-    monitoratge, amb les decisions i els paràmetres de la recollida.
   serves:
   - b
   - c

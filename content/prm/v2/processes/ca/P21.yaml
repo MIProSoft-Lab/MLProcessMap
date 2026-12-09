@@ -32,46 +32,28 @@ outcomes:
     S'estableix la traçabilitat entre els resultats de la validació i els requisits de les parts interessades.
 inputs:
 - workProduct: deployment-artifacts
-  name: Artefactes de desplegament
-  description: El model empaquetat, l'entrada al registre i la instància en funcionament.
   serves:
   - b
   - c
   - e
 - workProduct: stakeholder-requirements-specification
-  name: Especificació de requisits de les parts interessades
-  description: >-
-    Els requisits de les parts interessades acordats i prioritzats, amb el seu context d'ús i la seva
-    traçabilitat.
   serves:
   - a
   - c
   - e
   - h
 - workProduct: technical-problem-statement
-  name: Enunciat tècnic del problema
-  description: >-
-    El problema expressat en termes de dades, amb els criteris d'èxit, els riscs inicials i el concepte
-    operacional.
   serves:
   - a
   - d
 - workProduct: system-verification-report
-  name: Informe de verificació del sistema
-  description: Els resultats de la verificació i les no conformitats trobades.
   serves:
   - a
 - workProduct: reporting-templates
-  name: Plantilles d'informe
-  description: Els formats normalitzats per informar de les mètriques.
   serves:
   - f
 outputs:
 - workProduct: system-validation-report
-  name: Informe de validació del sistema
-  description: >-
-    L'estratègia de validació, els resultats obtinguts en condicions d'operació i respecte dels objectius de
-    negoci, l'avaluació de l'adequació a l'ús, les anomalies trobades i la decisió d'acceptació.
   serves:
   - a
   - b

@@ -17,22 +17,14 @@ outcomes:
   text: Se elabora un Registro de recopilación de datos que documenta las decisiones y los parámetros.
 inputs:
 - workProduct: data-catalog
-  name: Catálogo de datos
-  description: Las fuentes identificadas a las que conectarse, con sus condiciones de acceso y sus metadatos.
   serves:
   - a
   - b
 outputs:
 - workProduct: raw-dataset
-  name: Conjunto de datos en bruto
-  description: Los datos extraídos almacenados en un área de preparación.
   serves:
   - a
 - workProduct: data-collection-record
-  name: Registro de recopilación de datos
-  description: >-
-    La correspondencia de datos, los metadatos, los registros de extracción y la información de monitorización,
-    con las decisiones y los parámetros de la recopilación.
   serves:
   - b
   - c

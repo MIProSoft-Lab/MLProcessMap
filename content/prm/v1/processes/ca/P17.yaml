@@ -21,36 +21,24 @@ outcomes:
   text: Es pren una decisió sobre si el model està a punt per a la integració.
 inputs:
 - workProduct: model-artifact
-  name: Artefacte del model
-  description: El model entrenat que s'ha d'avaluar.
   serves:
   - b
   - c
   - d
 - workProduct: dataset-partitions
-  name: Particions del conjunt de dades
-  description: El conjunt de prova reservat.
   serves:
   - b
   - c
   - d
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: Les mètriques de model, les línies de base i els bancs de proves per a l'avaluació.
   serves:
   - a
   - e
 - workProduct: reporting-templates
-  name: Plantilles d'informe
-  description: Els formats normalitzats per informar de les mètriques.
   serves:
   - e
 outputs:
 - workProduct: validation-report
-  name: Informe de validació
-  description: >-
-    Els resultats de rendiment, l'anàlisi d'errors, les comprovacions de robustesa, la comparació amb
-    els criteris d'èxit i la decisió.
   serves:
   - a
   - b

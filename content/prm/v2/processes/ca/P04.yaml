@@ -27,41 +27,24 @@ outcomes:
     Es defineix la gestió de les dependències entre dades, models i programari al llarg del cicle de vida.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: >-
-    Els requisits funcionals, de rendiment i de qualitat del sistema i la seva línia de base de cost tècnic.
   serves:
   - a
   - c
   - d
   - e
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: Els requisits sobre les dades que necessita el sistema.
   serves:
   - b
   - c
 - workProduct: architecture-requirements-specification
-  name: Especificació de requisits d'arquitectura
-  description: >-
-    Els requisits d'interfície i els indicadors i objectius de nivell de servei que l'arquitectura ha de
-    suportar.
   serves:
   - a
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Registre de restriccions de cost i recursos
-  description: >-
-    Els requisits computacionals estimats, els costs d'entrenament i els límits de recursos d'inferència de la
-    classe de solució escollida.
   serves:
   - f
 outputs:
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: >-
-    La descripció de l'arquitectura, amb els diagrames de flux de dades i de models, els registres de decisions,
-    la gestió de dependències i els costs d'infraestructura previstos.
   serves:
   - a
   - b
@@ -71,10 +54,6 @@ outputs:
   - f
   - g
 - workProduct: disaster-recovery-plan
-  name: Pla de recuperació davant desastres
-  description: >-
-    Les estratègies de còpia de seguretat, els objectius de recuperació i els procediments de recuperació dels
-    components crítics del sistema.
   serves:
   - e
 activities:

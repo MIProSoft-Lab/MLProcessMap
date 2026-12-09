@@ -33,48 +33,32 @@ outcomes:
     established.
 inputs:
 - workProduct: maintenance-requests
-  name: Maintenance Requests
-  description: Issues escalated from operation that need a change.
   serves:
   - b
   - c
 - workProduct: monitoring-record
-  name: Monitoring Record
-  description: Drift and performance evidence.
   serves:
   - b
   - g
 - workProduct: integrated-system
-  name: Integrated System
-  description: The system whose capability is sustained.
   serves:
   - c
   - d
   - e
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: Retraining triggers, validation gates, and rollback mechanisms.
   serves:
   - a
   - d
 - workProduct: disaster-recovery-plan
-  name: Disaster Recovery Plan
-  description: >-
-    The backup strategies, recovery objectives, and recovery procedures for the critical components of
-    the system.
   serves:
   - a
   - d
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: Criteria to reassess a revised model.
   serves:
   - f
   - g
 outputs:
 - workProduct: maintenance-records
-  name: Maintenance Records
-  description: Actions, outcomes, trends, and model lineage.
   serves:
   - a
   - b

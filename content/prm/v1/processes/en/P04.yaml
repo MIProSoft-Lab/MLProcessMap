@@ -19,24 +19,17 @@ outcomes:
   text: Retraining and monitoring mechanisms are defined.
 inputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: The functional, performance, quality, and interface requirements of the system.
   serves:
   - a
   - c
   - d
   - e
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: The requirements on the data the system needs.
   serves:
   - b
   - c
 outputs:
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: >-
-    The architecture description, with data and model flow diagrams and decision logs.
   serves:
   - a
   - b

@@ -24,8 +24,6 @@ outcomes:
   text: Non-conformances are recorded for corrective action.
 inputs:
 - workProduct: integrated-system
-  name: Integrated System
-  description: The complete application with the model embedded.
   serves:
   - a
   - b
@@ -33,18 +31,12 @@ inputs:
   - d
   - e
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: The requirements the system is verified against.
   serves:
   - a
   - b
   - c
 outputs:
 - workProduct: system-verification-report
-  name: System Verification Report
-  description: >-
-    The results of functional, performance, fault tolerance, and operational readiness verification, and
-    the non-conformances found.
   serves:
   - a
   - b

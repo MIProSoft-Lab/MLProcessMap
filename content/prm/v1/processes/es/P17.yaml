@@ -22,36 +22,24 @@ outcomes:
   text: Se toma una decisión sobre si el modelo está listo para su integración.
 inputs:
 - workProduct: model-artifact
-  name: Artefacto del modelo
-  description: El modelo entrenado que se va a evaluar.
   serves:
   - b
   - c
   - d
 - workProduct: dataset-partitions
-  name: Particiones del conjunto de datos
-  description: El conjunto de prueba reservado.
   serves:
   - b
   - c
   - d
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: Las métricas de modelo, las líneas base y los benchmarks para la evaluación.
   serves:
   - a
   - e
 - workProduct: reporting-templates
-  name: Plantillas de informe
-  description: Los formatos normalizados para informar de las métricas.
   serves:
   - e
 outputs:
 - workProduct: validation-report
-  name: Informe de validación
-  description: >-
-    Los resultados de rendimiento, el análisis de errores, las comprobaciones de robustez, la comparación
-    con los criterios de éxito y la decisión.
   serves:
   - a
   - b

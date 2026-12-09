@@ -20,8 +20,6 @@ outcomes:
     sistema i les etapes posteriors.
 inputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificació de requisits de les parts interessades
-  description: Els requisits acordats de les parts interessades i el seu context d'ús.
   serves:
   - a
   - b
@@ -29,18 +27,12 @@ inputs:
   - d
 outputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: >-
-    Els requisits funcionals, de rendiment, de qualitat i d'interfície del sistema, amb la seva traçabilitat.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: >-
-    Els valors esperats, els formats, la qualitat i les metadades de les dades que necessita el sistema.
   serves:
   - a
   - b

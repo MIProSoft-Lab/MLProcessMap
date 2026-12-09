@@ -21,24 +21,16 @@ outcomes:
   text: S'estableixen les relacions entre els requisits de dades i les fonts.
 inputs:
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: Les necessitats de dades derivades dels requisits del sistema.
   serves:
   - a
   - d
   - e
 - workProduct: data-landscape-assessment
-  name: Avaluació del panorama de dades
-  description: L'avaluació preliminar de les dades disponibles per al projecte.
   serves:
   - b
   - d
 outputs:
 - workProduct: data-catalog
-  name: Catàleg de dades
-  description: >-
-    L'inventari de fonts internes i externes, amb les seves avaluacions de qualitat i les revisions legals
-    i ètiques.
   serves:
   - a
   - b

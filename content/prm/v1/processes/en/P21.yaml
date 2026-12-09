@@ -24,29 +24,21 @@ outcomes:
     A System Validation Report documenting tests, results, and identified issues is produced.
 inputs:
 - workProduct: integrated-system
-  name: Integrated System
-  description: The application with the model, to be tested.
   serves:
   - b
   - d
   - e
   - f
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: Metrics, baselines, and thresholds to judge results.
   serves:
   - a
   - c
   - d
 - workProduct: reporting-templates
-  name: Reporting Templates
-  description: Standard formats for recording results.
   serves:
   - g
 outputs:
 - workProduct: system-validation-report
-  name: System Validation Report
-  description: Tests performed, results, and identified issues.
   serves:
   - a
   - b

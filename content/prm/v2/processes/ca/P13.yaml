@@ -22,27 +22,17 @@ outcomes:
     configuració.
 inputs:
 - workProduct: enriched-dataset
-  name: Conjunt de dades enriquit
-  description: El conjunt de dades preparat per a l'anotació.
   serves:
   - a
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: Els requisits que defineixen els valors objectiu.
   serves:
   - a
   - b
 outputs:
 - workProduct: labeled-dataset
-  name: Conjunt de dades etiquetat
-  description: El conjunt de dades amb valors objectiu o categories assignats a cada mostra.
   serves:
   - a
 - workProduct: data-labeling-record
-  name: Registre d'etiquetatge de dades
-  description: >-
-    Les pautes d'etiquetatge, les metadades dels anotadors, els resultats del control de qualitat i la
-    configuració del procés.
   serves:
   - b
   - c

@@ -17,17 +17,11 @@ outcomes:
     S'estableixen les relacions entre els requisits, les conclusions analítiques i les decisions arquitectòniques.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: Els comportaments i les restriccions del sistema definits.
   serves:
   - a
   - c
 outputs:
 - workProduct: system-analysis-report
-  name: Informe d'anàlisi del sistema
-  description: >-
-    Els models analítics, els diagrames de flux de dades i les avaluacions de riscs que donen suport a
-    les decisions de disseny.
   serves:
   - a
   - b

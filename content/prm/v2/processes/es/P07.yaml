@@ -19,47 +19,28 @@ outcomes:
   text: Las métricas y los benchmarks son trazables y comparables a lo largo del ciclo de vida.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: >-
-    Los requisitos funcionales, de rendimiento y de calidad del sistema y su línea base de coste técnico.
   serves:
   - a
   - b
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los valores, formatos, calidad y metadatos esperados de los datos que necesita el sistema.
   serves:
   - a
   - b
 - workProduct: architecture-requirements-specification
-  name: Especificación de requisitos de arquitectura
-  description: >-
-    Los requisitos de interfaz y los indicadores y objetivos de nivel de servicio que la arquitectura debe
-    soportar.
   serves:
   - a
   - b
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Registro de restricciones de coste y recursos
-  description: >-
-    Los requisitos computacionales estimados, los costes de entrenamiento y los límites de recursos de
-    inferencia de la clase de solución seleccionada.
   serves:
   - b
 outputs:
 - workProduct: evaluation-framework
-  name: Marco de evaluación
-  description: >-
-    Las métricas de datos, de modelo, de entrenamiento y de coste, las líneas base y los benchmarks que se
-    usan en la evaluación.
   serves:
   - a
   - b
   - c
 - workProduct: reporting-templates
-  name: Plantillas de informe
-  description: Formatos normalizados para informar de las métricas y hacer su seguimiento.
   serves:
   - c
 activities:

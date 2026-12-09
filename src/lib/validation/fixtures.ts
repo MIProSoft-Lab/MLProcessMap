@@ -11,8 +11,8 @@ export function process(id = 'P01') {
     name: `Process ${id}`,
     purpose: 'Purpose.',
     outcomes: [{ id: 'a', text: 'Outcome a.' }],
-    inputs: [{ workProduct: 'goals', name: 'Goals', serves: ['a'] }],
-    outputs: [{ workProduct: 'plan', name: 'Plan', serves: ['a'] }],
+    inputs: [{ workProduct: 'goals', serves: ['a'] }],
+    outputs: [{ workProduct: 'plan', serves: ['a'] }],
     activities: [{ id: `${id}.1`, title: 'Activity', description: 'Does it.', primaryStudies: ['S1'], literature: ['smith2024'] }],
   };
 }
@@ -36,10 +36,16 @@ export function fixture(): Fixture {
     '/content/references.yaml': { references: [{ key: 'smith2024', authors: 'Smith, A.', title: 'Paper', year: 2024 }] },
     '/content/ui/en.yaml': { nav: { processes: 'Processes', count: '{n} processes' } },
     '/content/ui/es.yaml': { nav: { processes: 'Procesos', count: '{n} procesos' } },
-    '/content/prm/v1/work-products.yaml': {
+    '/content/prm/v1/work-products/en.yaml': {
       workProducts: [
-        { id: 'goals', type: 'information-item', external: true },
-        { id: 'plan', type: 'record' },
+        { id: 'goals', type: 'information-item', external: true, name: 'Goals', description: 'What the project is for.' },
+        { id: 'plan', type: 'record', name: 'Plan' },
+      ],
+    },
+    '/content/prm/v1/work-products/es.yaml': {
+      workProducts: [
+        { id: 'goals', type: 'information-item', external: true, name: 'Objetivos' },
+        { id: 'plan', type: 'record', name: 'Plan' },
       ],
     },
     '/content/prm/v1/processes/en/P01.yaml': process('P01'),

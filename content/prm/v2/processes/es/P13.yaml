@@ -23,27 +23,17 @@ outcomes:
     configuración.
 inputs:
 - workProduct: enriched-dataset
-  name: Conjunto de datos enriquecido
-  description: El conjunto de datos preparado para la anotación.
   serves:
   - a
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los requisitos que definen los valores objetivo.
   serves:
   - a
   - b
 outputs:
 - workProduct: labeled-dataset
-  name: Conjunto de datos etiquetado
-  description: El conjunto de datos con valores objetivo o categorías asignados a cada muestra.
   serves:
   - a
 - workProduct: data-labeling-record
-  name: Registro de etiquetado de datos
-  description: >-
-    Las pautas de etiquetado, los metadatos de los anotadores, los resultados del control de calidad y la
-    configuración del proceso.
   serves:
   - b
   - c

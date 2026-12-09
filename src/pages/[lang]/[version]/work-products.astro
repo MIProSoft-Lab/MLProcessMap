@@ -6,7 +6,8 @@ import ProcessChip from '../../../components/ProcessChip.astro';
 import SearchToolbar from '../../../components/SearchToolbar.astro';
 import { getProcess, getWorkProducts } from '../../../lib/content';
 import { versionLinks, versionPaths } from '../../../lib/paths';
-import { searchKey } from '../../../lib/text';
+import { plain, searchKey } from '../../../lib/text';
+import { prose } from '../../../lib/acronyms';
 import { pageLocale } from '../../../i18n/ui';
 
 export const getStaticPaths = versionPaths;
@@ -55,10 +56,13 @@ const types = ['information-item', 'artifact', 'record'] as const;
             <tr
               id={w.id}
               data-type={w.type}
-              data-search={searchKey([w.name, ...[...w.producers, ...w.consumers].map((l) => `${l.process} ${name(l.process)}`)].join(' '))}
+              data-search={searchKey(
+                [w.name, plain(w.description), ...[...w.producers, ...w.consumers].map((l) => `${l.process} ${name(l.process)}`)].join(' '),
+              )}
             >
               <td>
                 <strong>{w.name}</strong>
+                {w.description && <p class="wp-desc small muted" set:html={prose(w.description, locale)} />}
               </td>
               <td>
                 <span class="badge" title={t(`wp.def-${w.type}`)}>
@@ -140,6 +144,10 @@ const types = ['information-item', 'artifact', 'record'] as const;
 
   .wp-table td:first-child {
     min-width: 180px;
+  }
+
+  .wp-desc {
+    margin: 2px 0 0;
   }
 
   .wp-table tr {

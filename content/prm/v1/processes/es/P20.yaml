@@ -24,22 +24,16 @@ outcomes:
     del despliegue.
 inputs:
 - workProduct: model-artifact
-  name: Artefacto del modelo
-  description: El modelo validado y probado que se va a desplegar.
   serves:
   - a
   - b
   - c
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: La estrategia de despliegue y el entorno de destino.
   serves:
   - a
   - e
 outputs:
 - workProduct: deployment-artifacts
-  name: Artefactos de despliegue
-  description: El modelo empaquetado, la entrada en el registro y la instancia en producción.
   serves:
   - a
   - b
@@ -47,8 +41,6 @@ outputs:
   - d
   - e
 - workProduct: deployment-record
-  name: Registro de despliegue
-  description: Las configuraciones, las versiones y las desviaciones respecto al plan.
   serves:
   - e
   - f

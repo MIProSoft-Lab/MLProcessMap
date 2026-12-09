@@ -26,7 +26,7 @@ export const paths = {
   references: '/content/references.yaml',
   acronyms: '/content/acronyms.yaml',
   ui: (locale: string) => `/content/ui/${locale}.yaml`,
-  workProducts: (version: string) => `/content/prm/${version}/work-products.yaml`,
+  workProducts: (version: string, locale: string) => `/content/prm/${version}/work-products/${locale}.yaml`,
   processDir: (version: string, locale: string) => `/content/prm/${version}/processes/${locale}/`,
   process: (version: string, locale: string, id: string) => `/content/prm/${version}/processes/${locale}/${id}.yaml`,
   lifecycleDir: (locale: string) => `/content/lifecycles/${locale}/`,
@@ -48,7 +48,11 @@ export const contentKinds: ContentKind[] = [
   { name: 'references', pattern: /^\/content\/references\.yaml$/, schema: referencesSchema },
   { name: 'acronyms', pattern: /^\/content\/acronyms\.yaml$/, schema: acronymsSchema },
   { name: 'interface strings', pattern: /^\/content\/ui\/(?<locale>[^/]+)\.yaml$/, schema: uiSchema },
-  { name: 'work products', pattern: /^\/content\/prm\/(?<version>[^/]+)\/work-products\.yaml$/, schema: workProductsSchema },
+  {
+    name: 'work products',
+    pattern: /^\/content\/prm\/(?<version>[^/]+)\/work-products\/(?<locale>[^/]+)\.yaml$/,
+    schema: workProductsSchema,
+  },
   {
     name: 'process',
     pattern: /^\/content\/prm\/(?<version>[^/]+)\/processes\/(?<locale>[^/]+)\/(?<id>[^/]+)\.yaml$/,

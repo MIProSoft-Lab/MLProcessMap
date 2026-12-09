@@ -6,10 +6,10 @@ import { z } from 'astro/zod';
 const localized = z.object({ en: z.string() }).catchall(z.string());
 const processId = z.string().regex(/^P\d{2}$/);
 
+// An input or output names its work product by ID: the name and description
+// are in work-products/<lang>.yaml, the same for every process.
 const ioSchema = z.object({
   workProduct: z.string(),
-  name: z.string(),
-  description: z.string().default(''),
   serves: z.array(z.string()).default([]),
   optional: z.boolean().optional(),
 });
@@ -64,12 +64,15 @@ export const versionsSchema = z.object({
   ),
 });
 
+/** The work products of a version in one language. Only the name and description are translated. */
 export const workProductsSchema = z.object({
   workProducts: z.array(
     z.object({
       id: z.string(),
       type: z.enum(['information-item', 'artifact', 'record']),
       external: z.boolean().default(false),
+      name: z.string(),
+      description: z.string().default(''),
     }),
   ),
 });
@@ -193,12 +196,17 @@ export const uiSchema = z
   .nullable()
   .transform((x) => x ?? {});
 
-export type Process = z.infer<typeof processSchema>;
+/** A process as its file has it: the inputs and outputs only name their work products by ID. */
+export type ProcessFile = z.infer<typeof processSchema>;
+/** An input or output with the name and description of its work product. */
+export type IO = ProcessFile['inputs'][number] & { name: string; description: string };
+/** A process as the pages see it. */
+export type Process = Omit<ProcessFile, 'inputs' | 'outputs'> & { inputs: IO[]; outputs: IO[] };
 export type Activity = Process['activities'][number];
 export type Lifecycle = z.infer<typeof lifecycleSchema>;
 export type Version = z.infer<typeof versionsSchema>['versions'][number];
 export type Study = z.infer<typeof studiesSchema>['studies'][number];
 export type Reference = z.infer<typeof referencesSchema>['references'][number];
 export type Acronym = z.infer<typeof acronymsSchema>['acronyms'][number];
-export type WorkProductMeta = z.infer<typeof workProductsSchema>['workProducts'][number];
-export type WorkProductType = WorkProductMeta['type'];
+export type WorkProductEntry = z.infer<typeof workProductsSchema>['workProducts'][number];
+export type WorkProductType = WorkProductEntry['type'];

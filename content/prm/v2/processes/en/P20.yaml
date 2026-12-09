@@ -23,30 +23,20 @@ outcomes:
     A Deployment Record documenting deployment decisions, configurations, and actions is produced.
 inputs:
 - workProduct: model-artifact
-  name: Model Artifact
-  description: The validated and tested model to deploy.
   serves:
   - a
   - b
   - c
 - workProduct: system-architecture-documentation
-  name: System Architecture Documentation
-  description: Deployment strategy and target environment.
   serves:
   - a
   - e
 - workProduct: disaster-recovery-plan
-  name: Disaster Recovery Plan
-  description: >-
-    The backup strategies, recovery objectives, and recovery procedures for the critical components of
-    the system.
   serves:
   - a
   - e
 outputs:
 - workProduct: deployment-artifacts
-  name: Deployment Artifacts
-  description: Packaged model, registry entry, and live instance.
   serves:
   - a
   - b
@@ -54,8 +44,6 @@ outputs:
   - d
   - e
 - workProduct: deployment-record
-  name: Deployment Record
-  description: Configurations, versions, and divergences from the plan.
   serves:
   - e
   - f

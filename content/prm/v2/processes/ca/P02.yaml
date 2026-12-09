@@ -23,23 +23,15 @@ outcomes:
     interessades i els futurs requisits del sistema.
 inputs:
 - workProduct: technical-problem-statement
-  name: Enunciat tècnic del problema
-  description: El problema, els criteris d'èxit i el concepte operacional.
   serves:
   - b
   - c
 - workProduct: stakeholder-list
-  name: Llista de parts interessades
-  description: Una llista inicial de les parts que tenen interès en el sistema.
   serves:
   - a
   - d
 outputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificació de requisits de les parts interessades
-  description: >-
-    Les necessitats de les parts interessades i la visió funcional, i els requisits de les parts interessades
-    acordats i prioritzats que se'n deriven, amb el seu context d'ús i la seva traçabilitat.
   serves:
   - a
   - b

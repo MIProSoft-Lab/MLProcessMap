@@ -20,8 +20,6 @@ outcomes:
     del sistema y las etapas posteriores.
 inputs:
 - workProduct: stakeholder-requirements-specification
-  name: Especificación de requisitos de las partes interesadas
-  description: Los requisitos de las partes interesadas acordados y su contexto de uso.
   serves:
   - a
   - b
@@ -29,17 +27,12 @@ inputs:
   - d
 outputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: >-
-    Los requisitos funcionales, de rendimiento, de calidad y de interfaz del sistema, con su trazabilidad.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los valores, formatos, calidad y metadatos esperados de los datos que necesita el sistema.
   serves:
   - a
   - b

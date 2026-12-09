@@ -23,23 +23,15 @@ outcomes:
     established.
 inputs:
 - workProduct: technical-problem-statement
-  name: Technical Problem Statement
-  description: The problem, success criteria, and operational concept.
   serves:
   - b
   - c
 - workProduct: stakeholder-list
-  name: Stakeholder List
-  description: An initial list of the parties with an interest in the system.
   serves:
   - a
   - d
 outputs:
 - workProduct: stakeholder-requirements-specification
-  name: Stakeholder Requirements Specification
-  description: >-
-    The stakeholder needs and functional vision, and the agreed and prioritized stakeholder requirements
-    derived from them, with their context of use and traceability.
   serves:
   - a
   - b

@@ -20,27 +20,17 @@ outcomes:
     A summary report describing the strategy and the resulting dataset characteristics is produced.
 inputs:
 - workProduct: cleaned-dataset
-  name: Cleaned Dataset
-  description: The verified data with its quality issues resolved.
   serves:
   - a
 - workProduct: exploratory-data-analysis-report
-  name: Exploratory Data Analysis Report
-  description: The characteristics, patterns, and weak signals found in the data.
   serves:
   - a
   - d
 outputs:
 - workProduct: enriched-dataset
-  name: Enriched Dataset
-  description: The dataset with integrated sources, engineered features, and augmented samples.
   serves:
   - a
 - workProduct: data-enrichment-record
-  name: Data Enrichment Record
-  description: >-
-    The enrichment strategy, the operations applied, the conflicts resolved, and the provenance of each
-    feature.
   serves:
   - b
   - c

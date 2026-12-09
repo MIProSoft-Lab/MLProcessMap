@@ -20,39 +20,23 @@ outcomes:
   text: S'informa dels problemes de qualitat de les dades que no s'han pogut resoldre durant la neteja.
 inputs:
 - workProduct: raw-dataset
-  name: Conjunt de dades en brut
-  description: Les dades recollides a l'àrea de preparació.
   serves:
   - a
   - c
 - workProduct: exploratory-data-analysis-report
-  name: Informe d'anàlisi exploratòria de dades
-  description: >-
-    Un resum de les característiques estadístiques, les visualitzacions, els patrons i les tendències de les
-    dades.
   serves:
   - a
   - b
 - workProduct: data-quality-report
-  name: Informe de qualitat de les dades
-  description: >-
-    Documenta els defectes, els valors absents i els valors atípics que s'han de tenir en compte en planificar les
-    activitats de neteja.
   serves:
   - a
   - b
   - d
 outputs:
 - workProduct: cleaned-dataset
-  name: Conjunt de dades netejat
-  description: Les dades verificades amb els problemes resolts.
   serves:
   - a
 - workProduct: data-cleaning-record
-  name: Registre de neteja de dades
-  description: >-
-    Un registre de les transformacions aplicades, les eines emprades, els enllaços de traçabilitat entre les dades
-    en brut i les netejades, i els problemes de qualitat no resolts.
   serves:
   - b
   - c

@@ -8,7 +8,8 @@ const P01 = '/content/prm/v1/processes/en/P01.yaml';
 const P01es = '/content/prm/v1/processes/es/P01.yaml';
 const P02 = '/content/prm/v1/processes/en/P02.yaml';
 const lifecycle = '/content/lifecycles/en/basic.yaml';
-const workProducts = '/content/prm/v1/work-products.yaml';
+const workProducts = '/content/prm/v1/work-products/en.yaml';
+const workProductsEs = '/content/prm/v1/work-products/es.yaml';
 
 /** Validates the fixture after a change to it. */
 function check(change: (f: Fixture) => void = () => {}): Issue[] {
@@ -51,11 +52,11 @@ describe('files', () => {
   it('reports every schema problem with the path of the field', () => {
     const issues = check((f) => {
       f[P01].origin = 'somewhere';
-      delete f[P01].outputs[0].name;
+      delete f[P01].outputs[0].workProduct;
     });
     const messages = summary(issues).join('\n');
     expect(messages).toContain(`files: ${P01}: origin:`);
-    expect(messages).toContain(`files: ${P01}: outputs[0].name:`);
+    expect(messages).toContain(`files: ${P01}: outputs[0].workProduct:`);
   });
 
   it('reports problems in several files at once', () => {
@@ -170,9 +171,11 @@ describe('rules', () => {
   it('work-product-flow: inputs are produced or external, and external ones are not produced', () => {
     const issues = check((f) => {
       f[workProducts].workProducts = [
-        { id: 'plan', type: 'record', external: true },
-        { id: 'unused', type: 'artifact' },
+        { id: 'goals', type: 'information-item', name: 'Goals' },
+        { id: 'plan', type: 'record', external: true, name: 'Plan' },
+        { id: 'unused', type: 'artifact', name: 'Unused' },
       ];
+      delete f[workProductsEs];
     });
     expect(summary(issues)).toEqual([
       `work-product-flow: ${P01}: The input "Goals" is not an output of any process of v1.`,
@@ -182,14 +185,28 @@ describe('rules', () => {
     ]);
   });
 
-  it('work-product-flow: a work product has one name', () => {
-    expect(summary(check((f) => (f[P02].outputs[0].name = 'Project plan')))).toEqual([
-      `work-product-flow: ${P02}: The work product "plan" is called "Project plan" here, but "Plan" in P01.`,
+  it('work-product-flow: inputs and outputs are listed in the work products', () => {
+    expect(summary(errors(check((f) => (f[P02].outputs[0].workProduct = 'project-plan'))))).toEqual([
+      `work-product-flow: ${P02}: The output "project-plan" is not in content/prm/v1/work-products/en.yaml.`,
+    ]);
+  });
+
+  it('work-product-translations: same work products, order, type and scope as English', () => {
+    const issues = check((f) => {
+      f[workProductsEs].workProducts.reverse();
+      f[workProductsEs].workProducts[0].type = 'artifact';
+    });
+    expect(summary(issues)).toEqual([
+      `work-product-translations: ${workProductsEs}: The work products differ from the English file (here: plan, goals; in English: goals, plan).`,
+      `work-product-translations: ${workProductsEs}: "plan" has type artifact here, but record in English.`,
     ]);
   });
 
   it('work-product-dead-ends: outputs other than records are used (warning)', () => {
-    const issues = check((f) => (f[workProducts].workProducts[1].type = 'artifact'));
+    const issues = check((f) => {
+      f[workProducts].workProducts[1].type = 'artifact';
+      delete f[workProductsEs];
+    });
     expect(summary(issues)).toEqual([
       `work-product-dead-ends: ${P01}: The output "Plan" is not an input of any process.`,
       `work-product-dead-ends: ${P02}: The output "Plan" is not an input of any process.`,
@@ -199,9 +216,11 @@ describe('rules', () => {
   it('lifecycle-dataflow: inputs are available when a phase starts (warning)', () => {
     // P01 starts the lifecycle and needs a report that only P02, in the next phase, produces.
     const later = (f: Fixture) => {
-      f[P01].inputs.push({ workProduct: 'report', name: 'Report', serves: ['a'] });
-      f[P02].outputs.push({ workProduct: 'report', name: 'Report', serves: ['a'] });
+      f[workProducts].workProducts.push({ id: 'report', type: 'record', name: 'Report' });
+      f[P01].inputs.push({ workProduct: 'report', serves: ['a'] });
+      f[P02].outputs.push({ workProduct: 'report', serves: ['a'] });
       delete f[P01es];
+      delete f[workProductsEs];
     };
     // The loop phase returns to the start, so the plan is there from the second pass on.
     expect(summary(check(later))).toEqual([]);

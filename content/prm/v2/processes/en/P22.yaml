@@ -23,38 +23,25 @@ outcomes:
     A Monitoring Record documenting indicators, alerts, and response procedures is produced.
 inputs:
 - workProduct: live-model-outputs
-  name: Live Model Outputs
-  description: Predictions on live data, logged with their inputs.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: evaluation-framework
-  name: Evaluation Framework
-  description: >-
-    The data-level, model-level, training, and cost metrics, baselines, and benchmarks used for assessment.
   serves:
   - a
   - b
   - e
 - workProduct: architecture-requirements-specification
-  name: Architecture Requirements Specification
-  description: >-
-    The interface requirements and the Service Level Indicators and Objectives that the architecture has
-    to support.
   serves:
   - d
   - e
 - workProduct: system-validation-report
-  name: System Validation Report
-  description: The results obtained under operating conditions and the acceptance decision.
   serves:
   - b
 outputs:
 - workProduct: monitoring-record
-  name: Monitoring Record
-  description: Tracked indicators, observations, incidents, and responsibilities.
   serves:
   - a
   - b
@@ -62,8 +49,6 @@ outputs:
   - d
   - f
 - workProduct: alerting-configuration
-  name: Alerting Configuration
-  description: Thresholds, rules, and responses for each alert.
   serves:
   - e
 activities:

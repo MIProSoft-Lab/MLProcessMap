@@ -1,0 +1,251 @@
+workProducts:
+  - id: alerting-configuration
+    type: information-item
+    external: false
+    name: Configuració d'alertes
+    description: Els llindars, les regles i les respostes de cada alerta.
+  - id: archived-assets
+    type: artifact
+    external: false
+    name: Actius arxivats
+    description: Les dades, els artefactes del model, el llinatge i els registres conservats per a consulta o auditoria.
+  - id: business-goals-and-constraints
+    type: information-item
+    external: true
+    name: Objectius i restriccions del negoci
+    description: Els objectius de l'organització i els límits dins els quals s'han d'assolir.
+  - id: cleaned-dataset
+    type: artifact
+    external: false
+    name: Conjunt de dades netejat
+    description: Les dades verificades amb els problemes resolts.
+  - id: data-catalog
+    type: information-item
+    external: false
+    name: Catàleg de dades
+    description: L'inventari de fonts internes i externes, amb les seves avaluacions de qualitat i les revisions
+      legals i ètiques.
+  - id: data-cleaning-record
+    type: record
+    external: false
+    name: Registre de neteja de dades
+    description: Un registre de les transformacions aplicades, les eines emprades, els enllaços de traçabilitat
+      entre les dades en brut i les netejades, i els problemes de qualitat no resolts.
+  - id: data-collection-record
+    type: record
+    external: false
+    name: Registre de recollida de dades
+    description: El mapatge de dades, les metadades, els registres d'extracció i la informació de monitoratge, amb
+      les decisions i els paràmetres de la recollida.
+  - id: data-enrichment-record
+    type: record
+    external: false
+    name: Registre d'enriquiment de dades
+    description: L'estratègia d'enriquiment, les operacions aplicades, els conflictes resolts i la procedència de
+      cada característica.
+  - id: data-labeling-record
+    type: record
+    external: false
+    name: Registre d'etiquetatge de dades
+    description: Les pautes d'etiquetatge, les metadades dels anotadors, els resultats del control de qualitat i
+      la configuració del procés.
+  - id: data-landscape-assessment
+    type: information-item
+    external: false
+    name: Avaluació del panorama de dades
+    description: La viabilitat d'una solució basada en dades segons les dades i els recursos disponibles.
+  - id: data-quality-report
+    type: information-item
+    external: false
+    name: Informe de qualitat de les dades
+    description: Els defectes, els valors absents, els valors atípics i les males olors de les dades trobats,
+      cadascun vinculat a la comprovació que l'ha detectat.
+  - id: data-requirements-specification
+    type: information-item
+    external: false
+    name: Especificació de requisits de dades
+    description: Els valors esperats, els formats, la qualitat i les metadades de les dades que necessita el sistema.
+  - id: dataset-partitions
+    type: artifact
+    external: false
+    name: Particions del conjunt de dades
+    description: Els conjunts d'entrenament, de validació i de prova.
+  - id: decommissioning-record
+    type: record
+    external: false
+    name: Registre de posada fora de servei
+    description: Els desencadenants, l'abast, les disposicions i les accions dutes a terme.
+  - id: deployment-artifacts
+    type: artifact
+    external: false
+    name: Artefactes de desplegament
+    description: El model empaquetat, l'entrada al registre i la instància en funcionament.
+  - id: deployment-record
+    type: record
+    external: false
+    name: Registre de desplegament
+    description: Les configuracions, les versions i les divergències respecte del pla.
+  - id: design-baseline
+    type: information-item
+    external: false
+    name: Línia de base del disseny
+    description: El disseny acordat dels components, les interfícies i les estructures de gestió de dades i de
+      models, amb la seva justificació i traçabilitat.
+  - id: enriched-dataset
+    type: artifact
+    external: false
+    name: Conjunt de dades enriquit
+    description: El conjunt de dades amb fonts integrades, característiques elaborades i mostres augmentades.
+  - id: evaluation-framework
+    type: information-item
+    external: false
+    name: Marc d'avaluació
+    description: Les mètriques de dades i de model, les línies de base i els bancs de proves que s'empren per a
+      l'avaluació.
+  - id: exploratory-data-analysis-report
+    type: information-item
+    external: false
+    name: Informe d'anàlisi exploratòria de dades
+    description: Les característiques estadístiques, les visualitzacions, els patrons i les relacions trobats a les dades.
+  - id: integrated-system
+    type: artifact
+    external: false
+    name: Sistema integrat
+    description: El programari amb el model incorporat, incloses les interfícies adaptades i les salvaguardes.
+  - id: integration-record
+    type: record
+    external: false
+    name: Registre d'integració
+    description: Els canvis de codi, les interfícies, les salvaguardes i els enllaços de traçabilitat entre el
+      model i els components del sistema.
+  - id: labeled-dataset
+    type: artifact
+    external: false
+    name: Conjunt de dades etiquetat
+    description: El conjunt de dades amb valors objectiu o categories assignats a cada mostra.
+  - id: live-model-outputs
+    type: artifact
+    external: false
+    name: Sortides del model en producció
+    description: Les prediccions servides amb dades de producció.
+  - id: maintenance-records
+    type: record
+    external: false
+    name: Registres de manteniment
+    description: Les accions, els resultats, les tendències i el llinatge del model.
+  - id: maintenance-requests
+    type: information-item
+    external: false
+    name: Sol·licituds de manteniment
+    description: Els problemes que els procediments d'operació no poden resoldre.
+  - id: model-artifact
+    type: artifact
+    external: false
+    name: Artefacte del model
+    description: El model ajustat, amb les seves mesures de transparència.
+  - id: model-optimization-record
+    type: record
+    external: false
+    name: Registre d'optimització del model
+    description: L'estratègia de cerca, les configuracions provades, els resultats de validació i les decisions.
+  - id: model-selection-record
+    type: record
+    external: false
+    name: Registre de selecció del model
+    description: Les tècniques candidates, la seva comparació, la tècnica escollida i la justificació.
+  - id: model-training-record
+    type: record
+    external: false
+    name: Registre d'entrenament del model
+    description: Les configuracions, les llavors aleatòries, els procediments i els resultats de l'entrenament.
+  - id: monitoring-record
+    type: record
+    external: false
+    name: Registre de monitoratge
+    description: Els indicadors seguits, les observacions, les incidències i les responsabilitats.
+  - id: operation-records
+    type: record
+    external: false
+    name: Registres d'operació
+    description: El rendiment del servei, l'ús de recursos, les incidències i les sol·licituds.
+  - id: operational-procedures
+    type: information-item
+    external: false
+    name: Procediments operacionals
+    description: Els manuals d'operació, els procediments de contingència i la documentació d'usuari.
+  - id: optimized-model-configuration
+    type: artifact
+    external: false
+    name: Configuració optimitzada del model
+    description: Els hiperparàmetres i la configuració seleccionats per a la versió següent del model.
+  - id: raw-dataset
+    type: artifact
+    external: false
+    name: Conjunt de dades en brut
+    description: Les dades extretes emmagatzemades en una àrea de preparació.
+  - id: reporting-templates
+    type: information-item
+    external: false
+    name: Plantilles d'informe
+    description: Formats normalitzats per informar de les mètriques i fer-ne el seguiment.
+  - id: solution-class-selection-record
+    type: record
+    external: false
+    name: Registre de selecció de la classe de solució
+    description: Les classes de solució comparades, l'escollida i la justificació.
+  - id: stakeholder-list
+    type: information-item
+    external: true
+    name: Llista de parts interessades
+    description: Una llista inicial de les parts que tenen interès en el sistema.
+  - id: stakeholder-requirements-specification
+    type: information-item
+    external: false
+    name: Especificació de requisits de les parts interessades
+    description: Els requisits de les parts interessades acordats i prioritzats, amb el seu context d'ús i la seva
+      traçabilitat.
+  - id: system-analysis-report
+    type: information-item
+    external: false
+    name: Informe d'anàlisi del sistema
+    description: Els models analítics, els diagrames de flux de dades i les avaluacions de riscs que donen suport
+      a les decisions de disseny.
+  - id: system-architecture-documentation
+    type: information-item
+    external: false
+    name: Documentació de l'arquitectura del sistema
+    description: La descripció de l'arquitectura, amb els diagrames de flux de dades i de models i els registres
+      de decisions.
+  - id: system-codebase
+    type: artifact
+    external: true
+    name: Codi font del sistema
+    description: El codi font existent del sistema de programari.
+  - id: system-requirements-specification
+    type: information-item
+    external: false
+    name: Especificació de requisits del sistema
+    description: Els requisits funcionals, de rendiment, de qualitat i d'interfície del sistema, amb la seva traçabilitat.
+  - id: system-validation-report
+    type: information-item
+    external: false
+    name: Informe de validació del sistema
+    description: Les proves fetes, els resultats i els problemes identificats.
+  - id: system-verification-report
+    type: information-item
+    external: false
+    name: Informe de verificació del sistema
+    description: Els resultats de la verificació funcional, de rendiment, de tolerància a fallades i de la
+      preparació operacional, i les no conformitats trobades.
+  - id: technical-problem-statement
+    type: information-item
+    external: false
+    name: Enunciat tècnic del problema
+    description: El problema expressat en termes de dades, amb els criteris d'èxit, els riscs inicials i el
+      concepte operacional.
+  - id: validation-report
+    type: information-item
+    external: false
+    name: Informe de validació
+    description: Els resultats de rendiment, l'anàlisi d'errors, les comprovacions de robustesa, la comparació amb
+      els criteris d'èxit i la decisió.

@@ -18,8 +18,6 @@ outcomes:
     Traceability from stakeholder needs to system requirements and later steps is established.
 inputs:
 - workProduct: stakeholder-requirements-specification
-  name: Stakeholder Requirements Specification
-  description: The agreed stakeholder requirements and their context of use.
   serves:
   - a
   - b
@@ -27,18 +25,12 @@ inputs:
   - d
 outputs:
 - workProduct: system-requirements-specification
-  name: System Requirements Specification
-  description: >-
-    The functional, performance, quality, and interface requirements of the system, with their traceability.
   serves:
   - a
   - b
   - c
   - d
 - workProduct: data-requirements-specification
-  name: Data Requirements Specification
-  description: >-
-    The expected values, formats, quality, and metadata of the data the system needs.
   serves:
   - a
   - b

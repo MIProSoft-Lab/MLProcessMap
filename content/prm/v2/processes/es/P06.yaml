@@ -23,25 +23,16 @@ outcomes:
     arquitectónicas.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificación de requisitos del sistema
-  description: >-
-    Los requisitos funcionales, de rendimiento y de calidad del sistema y su línea base de coste técnico.
   serves:
   - a
   - b
   - c
 - workProduct: data-requirements-specification
-  name: Especificación de requisitos de datos
-  description: Los valores, formatos, calidad y metadatos esperados de los datos que necesita el sistema.
   serves:
   - a
   - b
 outputs:
 - workProduct: system-analysis-report
-  name: Informe de análisis del sistema
-  description: >-
-    Los modelos analíticos, los diagramas de flujo de datos, las cadenas de dependencias de datos, los
-    estudios de compromisos y las evaluaciones de riesgos que dan soporte a las decisiones de diseño.
   serves:
   - a
   - b

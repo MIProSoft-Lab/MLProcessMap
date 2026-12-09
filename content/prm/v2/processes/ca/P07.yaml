@@ -19,48 +19,28 @@ outcomes:
   text: Les mètriques i els bancs de proves són traçables i comparables al llarg del cicle de vida.
 inputs:
 - workProduct: system-requirements-specification
-  name: Especificació de requisits del sistema
-  description: >-
-    Els requisits funcionals, de rendiment i de qualitat del sistema i la seva línia de base de cost tècnic.
   serves:
   - a
   - b
 - workProduct: data-requirements-specification
-  name: Especificació de requisits de dades
-  description: >-
-    Els valors esperats, els formats, la qualitat i les metadades de les dades que necessita el sistema.
   serves:
   - a
   - b
 - workProduct: architecture-requirements-specification
-  name: Especificació de requisits d'arquitectura
-  description: >-
-    Els requisits d'interfície i els indicadors i objectius de nivell de servei que l'arquitectura ha de
-    suportar.
   serves:
   - a
   - b
   - c
 - workProduct: cost-and-resource-constraint-record
-  name: Registre de restriccions de cost i recursos
-  description: >-
-    Els requisits computacionals estimats, els costs d'entrenament i els límits de recursos d'inferència de la
-    classe de solució escollida.
   serves:
   - b
 outputs:
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades, de model, d'entrenament i de cost, les línies de base i els bancs de proves que
-    s'empren per a l'avaluació.
   serves:
   - a
   - b
   - c
 - workProduct: reporting-templates
-  name: Plantilles d'informe
-  description: Formats normalitzats per informar de les mètriques i fer-ne el seguiment.
   serves:
   - c
 activities:

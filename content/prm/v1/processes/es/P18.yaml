@@ -22,43 +22,29 @@ outcomes:
   text: Se establece la trazabilidad entre el modelo y los componentes del sistema.
 inputs:
 - workProduct: model-artifact
-  name: Artefacto del modelo
-  description: El modelo aprobado para su uso.
   serves:
   - a
 - workProduct: system-codebase
-  name: Código fuente del sistema
-  description: El código fuente existente del sistema software.
   serves:
   - a
   - b
 - workProduct: system-architecture-documentation
-  name: Documentación de la arquitectura del sistema
-  description: La estructura del sistema, incluida la disposición para tolerar salidas incorrectas.
   serves:
   - a
   - c
   - e
 - workProduct: design-baseline
-  name: Línea base del diseño
-  description: El diseño de los componentes y las interfaces mediante los que se conecta el modelo.
   serves:
   - a
   - b
   - e
 outputs:
 - workProduct: integrated-system
-  name: Sistema integrado
-  description: El software con el modelo incorporado, incluidas las interfaces adaptadas y las salvaguardas.
   serves:
   - a
   - b
   - c
 - workProduct: integration-record
-  name: Registro de integración
-  description: >-
-    Los cambios en el código, las interfaces, las salvaguardas y los vínculos de trazabilidad entre el
-    modelo y los componentes del sistema.
   serves:
   - d
   - e

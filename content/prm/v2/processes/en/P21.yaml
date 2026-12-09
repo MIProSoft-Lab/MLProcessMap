@@ -32,44 +32,28 @@ outcomes:
     Traceability between the validation results and the stakeholder requirements is established.
 inputs:
 - workProduct: deployment-artifacts
-  name: Deployment Artifacts
-  description: Packaged model, registry entry, and live instance.
   serves:
   - b
   - c
   - e
 - workProduct: stakeholder-requirements-specification
-  name: Stakeholder Requirements Specification
-  description: >-
-    The agreed and prioritized stakeholder requirements, with their context of use and traceability.
   serves:
   - a
   - c
   - e
   - h
 - workProduct: technical-problem-statement
-  name: Technical Problem Statement
-  description: >-
-    The problem expressed in data terms, with its success criteria, early risks, and operational concept.
   serves:
   - a
   - d
 - workProduct: system-verification-report
-  name: System Verification Report
-  description: The results of verification and the non-conformances found.
   serves:
   - a
 - workProduct: reporting-templates
-  name: Reporting Templates
-  description: The standardized formats for reporting metrics.
   serves:
   - f
 outputs:
 - workProduct: system-validation-report
-  name: System Validation Report
-  description: >-
-    The validation strategy, the results obtained under operating conditions and against the business
-    objectives, the assessment of fitness for use, the anomalies found, and the acceptance decision.
   serves:
   - a
   - b

@@ -34,48 +34,32 @@ outcomes:
     el llinatge del model.
 inputs:
 - workProduct: maintenance-requests
-  name: Sol·licituds de manteniment
-  description: Els problemes escalats des de l'operació que requereixen un canvi.
   serves:
   - b
   - c
 - workProduct: monitoring-record
-  name: Registre de monitoratge
-  description: Les evidències de deriva de dades i de rendiment.
   serves:
   - b
   - g
 - workProduct: integrated-system
-  name: Sistema integrat
-  description: El sistema la capacitat del qual es manté.
   serves:
   - c
   - d
   - e
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: Els desencadenants de reentrenament, els punts de control de validació i els mecanismes de reversió.
   serves:
   - a
   - d
 - workProduct: disaster-recovery-plan
-  name: Pla de recuperació davant desastres
-  description: >-
-    Les estratègies de còpia de seguretat, els objectius de recuperació i els procediments de recuperació dels
-    components crítics del sistema.
   serves:
   - a
   - d
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: Els criteris per tornar a avaluar un model revisat.
   serves:
   - f
   - g
 outputs:
 - workProduct: maintenance-records
-  name: Registres de manteniment
-  description: Les accions, els resultats, les tendències i el llinatge del model.
   serves:
   - a
   - b

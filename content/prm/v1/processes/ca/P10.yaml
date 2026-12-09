@@ -24,8 +24,6 @@ outcomes:
     S'estableix la traçabilitat entre els resultats de la caracterització i les futures accions de neteja.
 inputs:
 - workProduct: raw-dataset
-  name: Conjunt de dades en brut
-  description: Les dades recollides a l'àrea de preparació.
   serves:
   - a
   - b
@@ -33,19 +31,11 @@ inputs:
   - d
 outputs:
 - workProduct: exploratory-data-analysis-report
-  name: Informe d'anàlisi exploratòria de dades
-  description: >-
-    Les característiques estadístiques, les visualitzacions, els patrons i les relacions trobats a les
-    dades.
   serves:
   - a
   - d
   - e
 - workProduct: data-quality-report
-  name: Informe de qualitat de les dades
-  description: >-
-    Els defectes, els valors absents, els valors atípics i les males olors de les dades trobats, cadascun
-    vinculat a la comprovació que l'ha detectat.
   serves:
   - b
   - c

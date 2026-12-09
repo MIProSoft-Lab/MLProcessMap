@@ -22,42 +22,28 @@ outcomes:
   text: S'alliberen els recursos i es dona per conclosa la responsabilitat tècnica.
 inputs:
 - workProduct: integrated-system
-  name: Sistema integrat
-  description: Els components operacionals que s'han de posar fora de servei.
   serves:
   - a
   - b
   - f
 - workProduct: system-architecture-documentation
-  name: Documentació de l'arquitectura del sistema
-  description: L'estructura de desplegament i de dades per planificar la retirada.
   serves:
   - a
   - b
   - c
 - workProduct: evaluation-framework
-  name: Marc d'avaluació
-  description: >-
-    Les mètriques de dades, de model, d'entrenament i de cost, les línies de base i els bancs de proves que
-    s'empren per a l'avaluació.
   serves:
   - a
 - workProduct: monitoring-record
-  name: Registre de monitoratge
-  description: Els indicadors seguits, les observacions, les incidències i les responsabilitats.
   serves:
   - a
 outputs:
 - workProduct: decommissioning-record
-  name: Registre de posada fora de servei
-  description: Els desencadenants, l'abast, les disposicions i les accions dutes a terme.
   serves:
   - a
   - b
   - f
 - workProduct: archived-assets
-  name: Actius arxivats
-  description: Les dades, els artefactes del model, el llinatge i els registres conservats per a consulta o auditoria.
   serves:
   - c
   - d

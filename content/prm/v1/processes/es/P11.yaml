@@ -21,38 +21,23 @@ outcomes:
     Se informa de los problemas de calidad de los datos que no han podido resolverse durante la limpieza.
 inputs:
 - workProduct: raw-dataset
-  name: Conjunto de datos en bruto
-  description: Los datos recopilados en el área de preparación.
   serves:
   - a
   - c
 - workProduct: exploratory-data-analysis-report
-  name: Informe de análisis exploratorio de datos
-  description: >-
-    Un resumen de las características estadísticas, visualizaciones, patrones y tendencias de los datos.
   serves:
   - a
   - b
 - workProduct: data-quality-report
-  name: Informe de calidad de los datos
-  description: >-
-    Documenta los defectos, valores ausentes y valores atípicos que deben tenerse en cuenta al planificar
-    las actividades de limpieza.
   serves:
   - a
   - b
   - d
 outputs:
 - workProduct: cleaned-dataset
-  name: Conjunto de datos limpio
-  description: Los datos verificados con los problemas resueltos.
   serves:
   - a
 - workProduct: data-cleaning-record
-  name: Registro de limpieza de datos
-  description: >-
-    Un registro de las transformaciones aplicadas, las herramientas usadas, los vínculos de trazabilidad
-    entre los datos en bruto y los limpios y los problemas de calidad no resueltos.
   serves:
   - b
   - c
